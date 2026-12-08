@@ -3,7 +3,7 @@ title: Přehled — Fakulta podnikatelská VUT v Brně
 type: overview
 tags: [fp-vut, prehled]
 created: 2026-04-10
-updated: 2026-11-06
+updated: 2026-12-08
 ---
 
 # Přehled — Fakulta podnikatelská VUT v Brně
@@ -60,3 +60,8 @@ Některá témata se prolínají více kurzy:
 [[ipis2k|Podnikové informační systémy 2]] propojují integraci aplikací, RPA, audit, ITGC a cloud. 1 zdroj.
 
 Integrace a automatizace zlepšují předávání dat a opakovanou práci; audit a ITGC ověřují, zda lze systémům důvěřovat. Cloud mění způsob provozu a rozdělení odpovědností. Zápisky navazují na [[isms|ISMS]], [[bcm|kontinuitu činnosti]] a [[rizeni-rizik|řízení informačních rizik]] z [[imork|Managementu oborových řešení]].
+
+
+## Operační a systémová analýza (IosaK)
+
+V [[iosak|Operační a systémové analýze]] si na konkrétních příkladech vybereš [[iosak-system-a-rozhodovani|počet náhradních dílů]], najdeš [[iosak-sitova-analyza|práci, která určuje termín projektu]], ověříš [[iosak-predikce-casovych-rad|předpověď spotřeby]] nebo vysvětlíš [[iosak-klasifikacni-stromy|chyby klasifikátoru]]. Na postupy z kapitol odkazují řešení ve [[iosak-procvicovani|dvou sadách úloh]].

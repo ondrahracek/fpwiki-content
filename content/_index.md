@@ -1,7 +1,7 @@
 ---
 title: "Index"
 type: index
-updated: '2026-11-06'
+updated: '2026-12-08'
 ---
 
 # Index — FP VUT Wiki
@@ -10,6 +10,7 @@ Katalog všech stránek wiki. Aktualizováno při každé změně.
 
 ## Kurzy
 
+- [[iosak|Operační a systémová analýza (IosaK)]] — rozhodování, optimalizace, plánování, predikce a klasifikace dat.
 - [[ipis2k|Podnikové informační systémy 2 (Ipis2K)]] — integrace aplikací, robotická automatizace, audit, kontroly ITGC a cloud; přehledné zápisky, postupy a příklady. 1 zdroj.
 
 - [[ipmrk|Pokročilé metody v rozhodování (IpmrK)]] — fuzzy logika, neuronové sítě, GA, evoluční alg., chaos, optimalizace, datamining, predikce. 13 zdrojů.
@@ -273,3 +274,19 @@ Katalog všech stránek wiki. Aktualizováno při každé změně.
 ## Shrnutí zdrojů — Ipis2K
 
 - [[ipis2k-prezentace|Podnikové aplikace, automatizace, audit a cloud]] — propojení hlavních témat.
+
+## Témata — IosaK
+
+- [[iosak-system-a-rozhodovani|Systém, model a manažerské rozhodování]] — volba počtu náhradních dílů, výpočet Waldova a Bayesova kritéria, rozhodovací strom.
+- [[iosak-linearni-programovani|Lineární programování a simplexová metoda]] — výrobní plán v grafu, cesta mezi vrcholy, ruční výpočet a Řešitel.
+- [[iosak-doprava-a-zasoby|Dopravní úloha a řízení zásob]] — srovnání Vogelovy metody se severozápadním rohem a výpočet velikosti objednávky.
+- [[iosak-sitova-analyza|Síťová analýza CPM a PERT]] — návaznost činností, termín i nejistá doba trvání.
+- [[iosak-casove-rady|Časové řady a jejich diagnostika]] — porovnání sousedních období, sezónnost a místní výkyvy.
+- [[iosak-predikce-casovych-rad|Predikce časových řad]] — odhad spotřeby, význam parametrů ARIMA a počítání chyb.
+- [[iosak-klasifikacni-stromy|Klasifikace a rozhodovací stromy]] — riziková třída dodavatele a vyhodnocení poštovního filtru.
+- [[iosak-dolovani-z-dat|Dolování z dat a práce s textem]] — od recenzí přes tokeny k tabulce četností.
+- [[iosak-temata-a-sentiment|Analýza témat a sentimentu]] — hledání témat v recenzích, škála VADER a využití u hlášení závad.
+
+## Výstupy — IosaK
+
+- [[iosak-procvicovani|Procvičování operační a systémové analýzy]] — dvě sady po deseti úlohách s řešeními a odkazy na výklad postupu.
