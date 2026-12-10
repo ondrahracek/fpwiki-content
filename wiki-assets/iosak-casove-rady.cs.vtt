@@ -1,0 +1,236 @@
+WEBVTT
+
+00:00.300 --> 00:05.310
+Představ si, že spravuješ dům a máš
+naplánovat, kolik tepla bude potřeba příští
+
+00:05.340 --> 00:06.120
+leden.
+
+00:06.300 --> 00:12.510
+Tady jsou tři roky faktur. Každý bod ukazuje
+spotřebu za jeden měsíc. Takhle vypadá časová
+
+00:12.540 --> 00:13.200
+řada.
+
+00:13.260 --> 00:19.683
+Špičky se vrací každou zimu. To je sezónnost.
+Všimni si ale, že nahoru se posouvají i letní
+
+00:19.713 --> 00:23.400
+hodnoty. Tomu dlouhodobému růstu říkáme trend.
+
+00:23.900 --> 00:28.360
+Pro odhad ledna tedy stojí za to podívat se na
+stejný měsíc v minulých letech.
+
+00:29.017 --> 00:35.707
+Jak ověříme, že se podobají i jiné měsíce než
+ledny? Posuň kopii řady o dvanáct měsíců. Teď
+
+00:35.737 --> 00:38.837
+se proti sobě ocitnou i dvojice únorů a
+březnů.
+
+00:39.337 --> 00:45.787
+Odstupu mezi dvojicí měření říkáme zpoždění.
+Když chceme porovnat sousední měsíce, posuneme
+
+00:45.817 --> 00:47.917
+kopii jen o jednu pozici.
+
+00:48.217 --> 00:53.707
+Míru podobnosti si můžeme spočítat pro každý
+odstup. Těm výsledkům dohromady říkáme
+
+00:53.737 --> 00:57.357
+autokorelační funkce, zkráceně ACF.
+
+00:58.017 --> 01:03.677
+Zkusíme si jeden výsledek spočítat. Z faktur
+vezmeme jen druhou polovinu prvního roku.
+
+01:03.857 --> 01:09.797
+Zajímá nás, jestli vysoká spotřeba v jednom
+měsíci obvykle znamená vysokou i v příštím.
+
+01:10.097 --> 01:15.587
+Průměr těchto šesti měsíců je pět
+megawatthodin. V červenci i srpnu jsme tři pod
+
+01:15.617 --> 01:21.587
+průměrem. Vynásobíme mínus tři krát mínus tři
+a dostaneme kladnou devítku.
+
+01:21.617 --> 01:27.397
+Září je pod průměrem, říjen nad ním. Tuhle
+dvojici proto počítáme do mínusu.
+
+01:27.537 --> 01:33.027
+Tak projdeme všechny sousedy. Výsledky sečteme
+a vydělíme součtem čtverců všech šesti
+
+01:33.057 --> 01:37.747
+odchylek. Dělení udrží výsledek mezi mínus
+jednou a jednou.
+
+01:37.777 --> 01:43.667
+Vyjde zhruba nula celá šedesát jedna. Je to
+kladné. V tomhle půlroce tedy sousedé často
+
+01:43.697 --> 01:48.717
+leží na stejné straně průměru. Pro odhad
+spotřeby bychom použili delší řadu.
+
+01:49.350 --> 01:54.050
+K odhadu února už známe leden. Přidá nám něco
+i údaj za prosinec?
+
+01:54.230 --> 01:59.640
+Únor může být podobný lednu a leden prosinci.
+Pak se může zdát, že spolu souvisejí i
+
+01:59.670 --> 02:01.440
+prosinec a únor.
+
+02:01.470 --> 02:07.720
+PACF se ptá, jestli jejich vztah zůstane
+i po zohlednění ledna. To pomáhá rozhodnout,
+
+02:07.750 --> 02:10.730
+kterými staršími měsíci se v modelu zabývat.
+
+02:11.383 --> 02:17.033
+Podívejme se teď na faktury na přelomu prvního
+a druhého roku. V lednu jsme spotřebovali víc
+
+02:17.063 --> 02:19.843
+tepla než v prosinci. O kolik ho bylo víc?
+
+02:20.263 --> 02:26.153
+V prosinci jsme spotřebovali osm
+megawatthodin, v lednu deset. Odečteme osm od
+
+02:26.183 --> 02:29.713
+deseti. Spotřeba stoupla o dvě megawatthodiny.
+
+02:29.743 --> 02:35.793
+V únoru jsme spotřebovali devět. Odečteme
+lednových deset. Mínus jedna znamená, že jsme
+
+02:35.823 --> 02:39.243
+spotřebovali o jednu megawatthodinu méně než v
+lednu.
+
+02:39.383 --> 02:43.723
+Taková řada změn místo původních hodnot vzniká
+diferencováním.
+
+02:44.383 --> 02:49.953
+Jenže v lednu obvykle topíme víc než v
+prosinci. Chceme zjistit, jestli jsme letos
+
+02:49.983 --> 02:53.403
+spotřebovali víc i proti stejné části loňské
+zimy.
+
+02:53.743 --> 02:58.673
+Od lednových deseti odečteme loňských
+lednových devět. Meziročně jsme tedy
+
+02:58.703 --> 03:01.243
+spotřebovali o jednu megawatthodinu víc.
+
+03:01.503 --> 03:07.403
+Tomu říkáme sezónní diference. Uděláme ji pro
+každý měsíc, ke kterému máme loňský údaj.
+
+03:07.663 --> 03:11.123
+Ze tří let faktur dostaneme kolik meziročních
+rozdílů?
+
+03:11.183 --> 03:17.313
+Prvních dvanáct měsíců nemá loňský protějšek.
+Ze šestatřiceti měření tak vyjde dvacet čtyři
+
+03:17.343 --> 03:18.683
+meziročních rozdílů.
+
+03:19.317 --> 03:25.647
+Když vykreslíme právě tyhle meziroční rozdíly,
+zimní špičky už skoro zmizí. Pro odhad se teď
+
+03:25.677 --> 03:27.977
+můžeme učit ze změn proti loňsku.
+
+03:28.037 --> 03:33.287
+Má to smysl, pokud se ty změny chovají podobně
+v různých částech grafu. Drží se kolem
+
+03:33.317 --> 03:38.897
+stejného průměru? A kolísají stejně silně?
+Míře kolísání říkáme rozptyl.
+
+03:39.157 --> 03:44.567
+Se stálým průměrem a rozptylem ještě
+potřebujeme, aby vztah dvou hodnot závisel jen
+
+03:44.597 --> 03:49.657
+na jejich odstupu, ne na datu měření. Tomu
+říkáme slabá stacionarita.
+
+03:49.717 --> 03:54.967
+U našeho domu se podívej na jeden výkyv.
+Zrovna ten by stálo za to prověřit, než se na
+
+03:54.997 --> 03:56.217
+odhad spolehneme.
+
+03:56.850 --> 04:01.980
+Vrátíme se k fakturám. V posledním létě
+spotřeba mezi červencem a srpnem skokově
+
+04:02.010 --> 04:05.830
+vyrostla. Chceme ten skok oddělit od běžné
+úrovně.
+
+04:05.890 --> 04:12.180
+Na to se hodí vlnky. Pomáhají hledat určité
+tvary v krátkém úseku. Pro ostrý skok zkusíme
+
+04:12.210 --> 04:13.500
+Haarovu vlnku.
+
+04:13.530 --> 04:19.513
+Červencové tři a srpnových sedm megawatthodin
+nahradíme jejich průměrem, pěti. Tím tu
+
+04:19.543 --> 04:22.660
+dvojici vyhladíme. Tohle je aproximace.
+
+04:22.690 --> 04:28.980
+Co jsme vyhlazením ztratili? Červenec byl dva
+pod průměrem a srpen dva nad ním. Těm dvěma
+
+04:29.010 --> 04:34.700
+odchylkám říkáme detail. Když je přičteme k
+průměru, získáme původní hodnoty.
+
+04:34.730 --> 04:40.500
+Jindy hledáme v úseku několik rychlých vln za
+sebou. Na takové kmitání se hodí vlnka, která
+
+04:40.530 --> 04:42.910
+sama kmitá. Třeba Morletova.
+
+04:43.550 --> 04:50.080
+Zpátky k lednu. Stejný měsíc měl spotřebu
+devět, deset a jedenáct megawatthodin.
+
+04:50.110 --> 04:55.920
+Pokud se růst o jednu megawatthodinu zopakuje,
+pro příští leden vychází odhad dvanáct.
+
+04:55.950 --> 04:58.970
+Srpnový skok zůstává zvlášť k prověření.
