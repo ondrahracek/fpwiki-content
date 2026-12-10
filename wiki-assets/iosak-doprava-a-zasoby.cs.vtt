@@ -1,0 +1,340 @@
+WEBVTT
+
+00:00.170 --> 00:04.715
+Řídíš rozvoz ze dvou skladů. Ve skladu A
+je dvacet kusů, ve
+
+00:04.730 --> 00:09.555
+skladu B třicet. Oba odběratelé chtějí
+po pětadvaceti kusech.
+
+00:09.570 --> 00:11.955
+Celkem je na obou stranách padesát.
+
+00:11.970 --> 00:15.035
+Vystačíme tedy přesně se zbožím, které
+máme.
+
+00:15.050 --> 00:18.115
+Tomu říkáme vyrovnaná dopravní úloha.
+
+00:18.130 --> 00:20.995
+Spojnice v obrázku jsou čtyři možné
+trasy.
+
+00:21.010 --> 00:26.090
+Přeneseme je do tabulky. Řádek určuje
+sklad, sloupec odběratele.
+
+00:26.250 --> 00:29.755
+Třeba z béčka ke druhému stojí přeprava
+jednoho kusu jednu
+
+00:29.770 --> 00:35.183
+korunu. To je cena za kus. Podívej se
+nejdřív na prvního odběratele.
+
+00:35.343 --> 00:38.888
+Kdyby přišel o trasu ze skladu A za dvě
+koruny, zaplatí ze
+
+00:38.903 --> 00:43.608
+skladu B čtyři. Náhradní trasa je o dvě
+koruny na kus dražší.
+
+00:43.623 --> 00:47.568
+Druhý odběratel má z béčka cenu jedna, z
+áčka pět.
+
+00:47.583 --> 00:51.088
+Pokud o levnější trasu přijde tady,
+připlatí si čtyři koruny
+
+00:51.103 --> 00:54.303
+za kus. Těmto rozdílům říkáme diference.
+
+00:54.623 --> 00:57.903
+Ve Vogelově metodě je spočítáme i v obou
+řádcích.
+
+00:58.223 --> 01:01.503
+Největší rozdíl je čtyři u druhého
+odběratele.
+
+01:01.663 --> 01:04.223
+Začneme tedy jeho levnou trasou z béčka.
+
+01:04.303 --> 01:08.448
+Sklad má třicet kusů, odběratel
+potřebuje pětadvacet.
+
+01:08.463 --> 01:12.608
+Pošleme pětadvacet. Druhý má hotovo a ve
+skladu B jich zbývá
+
+01:12.623 --> 01:16.968
+pět. Prvnímu odběrateli pošleme všech
+dvacet ze skladu A a
+
+01:16.983 --> 01:22.143
+doplníme pět ze skladu B. Teď sedí oba
+sklady i oba odběratelé.
+
+01:22.503 --> 01:25.143
+Sečteme náklad všech využitých tras.
+
+01:25.223 --> 01:29.648
+Pětadvacet kusů po koruně, dvacet po
+dvou a pět po čtyřech.
+
+01:29.663 --> 01:34.248
+Dohromady osmdesát pět korun. Vogelova
+metoda nám dala přípustný
+
+01:34.263 --> 01:38.408
+plán. U téhle malé tabulky můžeme
+zkusit, co by stála jeho
+
+01:38.423 --> 01:42.768
+změna. Jeden kus přesměrujeme z A od
+prvního odběratele ke
+
+01:42.783 --> 01:47.368
+druhému. Aby oba pořád dostali stejně
+kusů, z B pošleme jeden
+
+01:47.383 --> 01:51.543
+kus opačně. Za přesun ze skladu A
+připlatíme tři koruny.
+
+01:51.783 --> 01:54.263
+Za přesun ze skladu B další tři.
+
+01:54.343 --> 01:58.328
+Každý možný odklon od našeho rozvozu je
+v této tabulce násobkem
+
+01:58.343 --> 02:02.223
+téhle výměny. Proto je osmdesát pět
+korun minimum.
+
+02:02.343 --> 02:06.368
+Metoda severozápadního rohu začne vlevo
+nahoře a cenu při tom
+
+02:06.383 --> 02:10.781
+nesleduje. Když prohodíš sloupce, začne
+u drahé trasy z A ke
+
+02:10.796 --> 02:14.808
+druhému odběrateli. V tom pořadí vyjde
+rozvoz na dvě stě pět
+
+02:14.823 --> 02:18.743
+korun. Co když ve skladu B pět kusů
+chybí?
+
+02:18.823 --> 02:22.808
+Odběratelé pořád chtějí padesát, ale
+skutečné sklady mají jen
+
+02:22.823 --> 02:26.888
+pětačtyřicet. Do tabulky doplníme
+fiktivního dodavatele s pěti
+
+02:26.903 --> 02:30.823
+kusy. Jeho dodávka je zápis nedodaného
+množství.
+
+02:30.903 --> 02:35.208
+Jestli dodavatelé naopak mají víc, než
+odběratelé chtějí, zapíšeme
+
+02:35.223 --> 02:37.943
+nevyužité kusy k fiktivnímu odběrateli.
+
+02:38.103 --> 02:41.608
+Kdyby některá cesta byla zavřená,
+přeprava po ní musí vyjít
+
+02:41.623 --> 02:46.128
+nulová. V některých zadáních ji označuje
+velmi vysoká prohibitivní
+
+02:46.143 --> 02:50.383
+sazba. Po výpočtu ověříme skutečné
+množství na té trase.
+
+02:50.503 --> 02:54.463
+Při shodě největších diferencí se
+podívej na pravidlo v zadání.
+
+02:54.583 --> 02:58.248
+V jedné konvenci mezi shodnými řadami
+hledáme sazbu, která
+
+02:58.263 --> 03:00.743
+je nejmenší ve svém řádku i sloupci.
+
+03:00.983 --> 03:03.863
+Takové buňce se tam říká sedlový bod.
+
+03:04.203 --> 03:07.563
+Právě jsme rozhodli, kam zboží poslat
+při jednom rozvozu.
+
+03:07.883 --> 03:11.003
+Teď plánujeme, jak sklad doplňovat celý
+rok.
+
+03:11.323 --> 03:14.883
+Ukážeme si to na skladu, který vydá
+dvanáct set kusů ročně.
+
+03:15.003 --> 03:17.708
+Každá objednávka stojí padesát korun.
+
+03:17.723 --> 03:21.443
+Pokud objednáváš malé dávky, musíš
+objednávat častěji.
+
+03:21.563 --> 03:24.723
+Držení jednoho kusu po celý rok stojí
+tři koruny.
+
+03:24.843 --> 03:28.843
+Pokud bereš velké dávky, leží ti ve
+skladu průměrně víc kusů.
+
+03:29.323 --> 03:33.588
+Základní model předpokládá, že zboží
+odchází rovnoměrně a že
+
+03:33.603 --> 03:36.963
+další dodávka může přijít hned, když
+zásoba dojde.
+
+03:37.083 --> 03:39.603
+Pak graf zásoby vypadá jako zuby.
+
+03:39.723 --> 03:43.163
+Po dodávce vyskočí a při spotřebě
+pravidelně klesá.
+
+03:43.483 --> 03:46.723
+Takhle vypadá statický model pro stálé
+podmínky.
+
+03:46.843 --> 03:50.388
+Kdyby například v létě spotřeba výrazně
+rostla, plán, který
+
+03:50.403 --> 03:53.763
+s tím počítá, může být v různých
+měsících jiný.
+
+03:53.883 --> 03:58.075
+Pak jde o dynamický model. Zkusme
+objednávat po dvou stech
+
+03:58.090 --> 04:02.475
+kusech. V grafu vidíš zásobu po dodávce
+a jak postupně klesá
+
+04:02.490 --> 04:06.530
+k nule. Polovina mezi dvěma sty a nulou
+je sto kusů.
+
+04:06.570 --> 04:09.115
+To je průměrná zásoba během cyklu.
+
+04:09.130 --> 04:11.515
+Za rok potřebujeme dvanáct set kusů.
+
+04:11.530 --> 04:15.115
+Když jich přijde dvě stě s každou
+dodávkou, potřebujeme šest
+
+04:15.130 --> 04:19.675
+dodávek. Šest stejně dlouhých cyklů za
+rok znamená jeden cyklus
+
+04:19.690 --> 04:23.755
+za dva měsíce. Šest objednávek po
+padesáti korunách stojí tři
+
+04:23.770 --> 04:27.795
+sta. Průměrných sto kusů po třech
+korunách ročně stojí také
+
+04:27.810 --> 04:32.075
+tři sta. Dohromady tedy šest set korun
+za objednávání a držení
+
+04:32.090 --> 04:36.875
+za rok. V grafu ročních nákladů klesá
+křivka objednávání, protože
+
+04:36.890 --> 04:39.410
+s větší dávkou je objednávek méně.
+
+04:39.570 --> 04:43.875
+Náklad držení současně roste. Sečteme je
+pro každou velikost
+
+04:43.890 --> 04:48.755
+dávky. S dávkou sto kusů nebo čtyři sta
+vyjde v našem příkladu
+
+04:48.770 --> 04:53.395
+sedm set padesát korun ročně. Uprostřed
+v minimu vychází dvě
+
+04:53.410 --> 04:57.395
+stě kusů a šest set korun. V tomto
+základním modelu jsou v
+
+04:57.410 --> 04:59.730
+minimu obě složky stejně velké.
+
+04:59.890 --> 05:04.210
+Stejné množství spočítáme vzorcem
+ekonomické velikosti objednávky.
+
+05:04.370 --> 05:09.435
+Pod odmocninu dáme dvakrát roční
+poptávku krát cenu jedné objednávky,
+
+05:09.450 --> 05:11.915
+děleno roční cenou držení kusu.
+
+05:11.930 --> 05:14.530
+S našimi hodnotami dostaneme dvě stě
+kusů.
+
+05:15.210 --> 05:19.130
+Pro dnešní rozvoz pošleme prvému
+odběrateli dvacet kusů z A
+
+05:19.210 --> 05:23.210
+a pět z B. Druhému pošleme pětadvacet z
+B.
+
+05:23.370 --> 05:26.370
+Hotový rozvoz stojí osmdesát pět korun.
+
+05:26.570 --> 05:30.075
+Pro celoroční doplňování stejného zboží
+zvolíme za uvedených
+
+05:30.090 --> 05:33.810
+podmínek dávku dvě stě kusů, jednou za
+dva měsíce.
+
+05:34.010 --> 05:37.715
+První rozhodnutí říká, kam mají jet
+dnešní dodávky.
+
+05:37.730 --> 05:41.210
+Druhé říká, jak velké dodávky mají do
+skladu chodit.
