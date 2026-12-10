@@ -1,0 +1,293 @@
+WEBVTT
+
+00:00.170 --> 00:02.395
+Řídíš dodávku tepla do jednoho domu.
+
+00:02.410 --> 00:06.915
+Na příští hodinu musíš nastavit dodávku
+už teď, kdy skutečnou
+
+00:06.930 --> 00:10.955
+spotřebu ještě neznáš. Podíváš se na tři
+po sobě jdoucí hodinové
+
+00:10.970 --> 00:14.330
+odečty. Hodina jedna, jedna
+megawatthodina.
+
+00:14.730 --> 00:18.675
+Ve druhé hodině tři a ve třetí dvě
+megawatthodiny.
+
+00:18.690 --> 00:21.090
+Čtvrtá hodina je zatím prázdná.
+
+00:21.290 --> 00:25.570
+Jak daleko dopředu se ptáš, tomu se říká
+horizont předpovědi.
+
+00:25.690 --> 00:30.322
+Tady potřebuješ jednu hodinu. Když odhad
+sestavíš z odečtů,
+
+00:30.337 --> 00:34.162
+je to kvantitativní předpověď. Co když
+ale dům zrovna otevřeli
+
+00:34.177 --> 00:38.377
+po zateplení? Měření před změnou pak
+popisují jiný provoz.
+
+00:38.457 --> 00:42.162
+Dokud nemáš nové odečty, můžeš se zeptat
+správce, jak se dům
+
+00:42.177 --> 00:45.857
+používá, nebo ho porovnat s podobným
+zatepleným domem.
+
+00:45.977 --> 00:49.137
+Odhadu ze zkušenosti říkáme
+kvalitativní.
+
+00:49.257 --> 00:53.082
+Při metodě Delphi se nejdřív zeptáš
+třeba správce a energetika
+
+00:53.097 --> 00:57.057
+každého zvlášť. Oba dostanou společnou
+zpětnou vazbu.
+
+00:57.177 --> 01:00.217
+V dalším kole podle ní mohou své odhady
+upravit.
+
+01:00.570 --> 01:02.570
+Vraťme se k odečtům našeho domu.
+
+01:02.890 --> 01:07.355
+Zkusíme jednoduché pravidlo. Na příští
+hodinu naplánujeme stejnou
+
+01:07.370 --> 01:10.010
+spotřebu jako v poslední známé hodině.
+
+01:10.410 --> 01:14.475
+Po první hodině známe jednu
+megawatthodinu, takže i na druhou
+
+01:14.490 --> 01:19.435
+odhadneme jednu. Po skončení druhé
+hodiny měřidlo ukáže tři.
+
+01:19.450 --> 01:21.930
+Odhad je o dvě megawatthodiny níž.
+
+01:22.410 --> 01:25.970
+Na třetí hodinu už vycházíme z těchto
+tří megawatthodin.
+
+01:26.090 --> 01:30.235
+Skutečný třetí odběr jsou dvě. Tentokrát
+jsme tedy o jednu
+
+01:30.250 --> 01:34.835
+megawatthodinu výš. Čára v grafu
+ukazuje, které údaje už byly
+
+01:34.850 --> 01:39.490
+při odhadu známé. Pozdější odečty
+použijeme až při kontrole.
+
+01:40.177 --> 01:44.842
+V řádku pro druhou hodinu vidíš odhad
+jedna a skutečnost tři.
+
+01:44.857 --> 01:47.442
+Mezi nimi chybí dvě megawatthodiny.
+
+01:47.457 --> 01:51.497
+Ve třetí hodině jsme naopak o jednu
+megawatthodinu přestřelili.
+
+01:51.777 --> 01:56.257
+Jestli nás větší omyl trápí víc, obě
+velikosti chyb umocníme.
+
+01:56.417 --> 02:01.322
+Chyba druhé hodiny přispěje čtyřkou,
+chyba třetí jedničkou.
+
+02:01.337 --> 02:05.162
+Součet čtyři plus jedna dělíme dvěma,
+protože máme dvě hodiny
+
+02:05.177 --> 02:08.817
+k porovnání. Vyjde dvě a půl
+megawatthodiny na druhou.
+
+02:09.457 --> 02:12.897
+Průměru čtverců chyb říkáme MSE.
+
+02:13.237 --> 02:16.237
+Necháme stejné hodiny i stejné chyby.
+
+02:16.357 --> 02:20.997
+Tentokrát se ptáme, jakou část skutečné
+spotřeby omyl představoval.
+
+02:21.557 --> 02:25.142
+Ve druhé hodině byly z naměřených tří
+megawatthodin dvě nad
+
+02:25.157 --> 02:30.022
+odhadem. To jsou dvě třetiny. Ve třetí
+hodině byl omyl jedna
+
+02:30.037 --> 02:33.677
+megawatthodina při odběru dvou, tedy
+polovina.
+
+02:33.957 --> 02:37.782
+Obě části zprůměrujeme a výsledek
+převedeme na procenta.
+
+02:37.797 --> 02:41.142
+Vyjde přibližně padesát osm celých tři
+procenta.
+
+02:41.157 --> 02:45.557
+Tomu se říká MAPE, průměrná absolutní
+procentní chyba.
+
+02:45.797 --> 02:49.182
+Kdyby měřidlo ukázalo nulu, neměli
+bychom čím dělit.
+
+02:49.197 --> 02:53.317
+V takové hodině procentní chybu tímto
+způsobem nespočítáme.
+
+02:54.010 --> 02:57.610
+Podívej se na bílé body. To jsou stejné
+tři odečty domu.
+
+02:58.090 --> 03:02.035
+Zajímá nás, jestli spotřeba před dalším
+odhadem stoupala, nebo
+
+03:02.050 --> 03:06.635
+klesala. Ve druhé hodině dům odebral tři
+megawatthodiny, v
+
+03:06.650 --> 03:10.490
+první jednu. Odběr stoupl o dvě
+megawatthodiny.
+
+03:11.050 --> 03:15.010
+Ze druhé hodiny do třetí naopak z těch
+tří klesl na dvě.
+
+03:15.130 --> 03:17.690
+To je pokles o jednu megawatthodinu.
+
+03:17.930 --> 03:21.435
+Tady bychom při odhadu příští změny
+použili poslední známou
+
+03:21.450 --> 03:24.250
+změnu, ten pokles o jednu
+megawatthodinu.
+
+03:24.490 --> 03:29.435
+Takto sestavený model může mít zápis
+ARIMA jedna, jedna, nula.
+
+03:29.450 --> 03:33.115
+První jednička znamená jednu minulou
+změnu na vstupu.
+
+03:33.130 --> 03:36.635
+Prostřední jednička říká, že jsme odečty
+jednou převedli na
+
+03:36.650 --> 03:41.435
+rozdíly. Nula vpravo říká, že k odhadu
+zvlášť nepřidáváme staré
+
+03:41.450 --> 03:46.155
+chyby předpovědi. Jakou váhu ten
+poslední pokles dostane, zjistíme
+
+03:46.170 --> 03:50.435
+na delší historii. Až model odhadne
+příští změnu, přičteme
+
+03:50.450 --> 03:53.930
+ji k poslednímu odečtu domu, ke dvěma
+megawatthodinám.
+
+03:54.270 --> 03:57.790
+Představ si, že máme i starší záznamy
+stejného domu.
+
+03:57.870 --> 04:00.430
+Složitější model nastavíme z prvního
+dne.
+
+04:00.750 --> 04:04.630
+Druhý den si necháme na porovnání s
+pravidlem posledního odečtu.
+
+04:04.670 --> 04:06.990
+Přibližme druhou hodinu druhého dne.
+
+04:07.230 --> 04:10.430
+Podle posledního odečtu jsme čekali
+jednu megawatthodinu.
+
+04:10.750 --> 04:14.015
+Představ si, že druhý model odhadl dvě.
+
+04:14.030 --> 04:18.030
+Oba odhady měříme proti stejnému odběru,
+třem megawatthodinám.
+
+04:18.190 --> 04:21.375
+Pokud jsme na druhém dni model vybrali,
+prověříme ho ještě
+
+04:21.390 --> 04:24.190
+na třetím. Ten jsme do té chvíle
+nepoužili.
+
+04:24.350 --> 04:27.990
+Teprve za posledním měřením začíná
+skutečný výhled.
+
+04:28.030 --> 04:32.695
+Přerušovaná čára je odhad. Pásmo
+připomíná, že budoucí odběr
+
+04:32.710 --> 04:36.463
+může být i výš nebo níž. Vrátíme se k
+domu.
+
+04:36.703 --> 04:40.263
+V poslední známé hodině dům odebral dvě
+megawatthodiny.
+
+04:40.303 --> 04:43.623
+Jednoduchý odhad pro čtvrtou hodinu je
+tedy také dvě.
+
+04:43.663 --> 04:46.423
+Podle tohoto čísla teď nastavíme
+dodávku.
+
+04:46.463 --> 04:50.568
+Jakmile skončí čtvrtá hodina, změříme
+spotřebu a zjistíme,
+
+04:50.583 --> 04:52.063
+o kolik se odhad lišil.
