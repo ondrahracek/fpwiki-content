@@ -5,12 +5,14 @@ type: topic
 tags: [iosak, predikce]
 sources: []
 created: 2026-12-06
-updated: 2026-12-08
+updated: 2026-12-10
 ---
 
 # Časové řady a jejich diagnostika
 
 Lednová spotřeba tepla je vyšší než v prosinci. **Opakuje se to každou zimu, nebo odběr už delší dobu roste?** Měsíční údaje seřazené podle data tvoří časovou řadu. Lednové číslo má smysl porovnat jak s minulým měsícem, tak s loňským lednem. Každé porovnání odpovídá na jinou otázku.
+
+![[iosak-casove-rady.mp4|Výukové video · 5 min]]
 
 ## Trend, sezónnost a zpoždění
 
