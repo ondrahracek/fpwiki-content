@@ -5,12 +5,14 @@ type: topic
 tags: [iosak, optimalizace]
 sources: []
 created: 2026-12-06
-updated: 2026-12-08
+updated: 2026-12-11
 ---
 
 # Dopravní úloha a řízení zásob
 
 Dva sklady mají rozvézt zboží dvěma odběratelům. Každá trasa stojí jinak a každý sklad má omezené zásoby. **Dopravní úloha** určí, kolik jednotek poslat po které trase, aby se pokryla poptávka při co nejnižším nákladu.
+
+![[iosak-doprava-a-zasoby.mp4|Výukové video · 5 min 42 s]]
 
 ## Dopravní tabulka
 
