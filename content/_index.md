@@ -1,7 +1,7 @@
 ---
 title: "Index"
 type: index
-updated: '2026-12-08'
+updated: '2026-12-12'
 ---
 
 # Index — FP VUT Wiki
@@ -9,6 +9,8 @@ updated: '2026-12-08'
 Katalog všech stránek wiki. Aktualizováno při každé změně.
 
 ## Kurzy
+
+- [[imprk|Management průmyslových řešení (ImprK)]] — průmyslové řízení, odolnost sítí, datová centra a bezpečnost výroby na provozních příkladech.
 
 - [[iosak|Operační a systémová analýza (IosaK)]] — rozhodování, optimalizace, plánování, predikce a klasifikace dat.
 - [[ipis2k|Podnikové informační systémy 2 (Ipis2K)]] — integrace aplikací, robotická automatizace, audit, kontroly ITGC a cloud; přehledné zápisky, postupy a příklady. 1 zdroj.
@@ -290,3 +292,20 @@ Katalog všech stránek wiki. Aktualizováno při každé změně.
 ## Výstupy — IosaK
 
 - [[iosak-procvicovani|Procvičování operační a systémové analýzy]] — dvě sady po deseti úlohách s řešeními a odkazy na výklad postupu.
+
+## Témata — ImprK
+
+- [[imprk-prumyslove-rizeni-a-bezpecnost|Průmyslové řízení a jeho bezpečnost]] — význam zkratek, obrana do hloubky a hodnocení produktů.
+- [[imprk-prumyslovy-ethernet|Průmyslový Ethernet a síťové prostředí]] — cesta kabelu k automatizačnímu ostrůvku, MICE a síťové vrstvy L1 až L3.
+- [[imprk-prumyslove-site-a-odolnost|Odolnost průmyslových sítí]] — redundance spojů, zařízení a napájení, dostupnost a MCN.
+- [[imprk-scada|SCADA a řízení průmyslových procesů]] — cesta měření, alarm a zásah obsluhy, řízení a DPI.
+- [[imprk-datova-centra|Datová centra]] — tři infrastruktury, Tier, certifikace a podpůrné technologie.
+- [[imprk-virtualizace-a-kontejnery|Virtualizace a kontejnery]] — hypervizor, ochrana virtuální sítě, obnova prostředí a orchestrace.
+- [[imprk-uloziste-zalohy-a-obnova|Úložiště, zálohy a obnova]] — NAS a SAN, zálohovací služby, pravidlo 3-2-1-1-0 a zkoušky obnovy.
+- [[imprk-cloud-a-ochrana-dat|Cloud a ochrana dat]] — pravidla poskytovatele, sdílená odpovědnost a ochrana cloudových služeb a dat.
+- [[imprk-prumyslove-bezpecnostni-zony|Průmyslové zóny a firewally]] — segmentace, zapojení DMZ, pravidla firewallu a jednosměrný přenos.
+- [[imprk-prumyslove-bezdratove-site|Průmyslové bezdrátové sítě]] — Wi-Fi, rušení, Clear Space a LiFi.
+- [[imprk-prumysl-4-0-a-digitalni-vyroba|Průmysl 4.0 a digitální výroba]] — principy průmyslové výroby, Průmysl 5.0 a digitální dvojče.
+- [[imprk-iot-a-prumyslova-data|IoT, průmyslová data a jejich bezpečnost]] — šest oblastí ochrany IoT, velká data a blockchain.
+- [[imprk-zero-trust-a-sase|Zero Trust a SASE]] — řízení přístupu k aplikacím a síťové a bezpečnostní služby.
+- [[imprk-ai-a-jeji-rizika|Umělá inteligence a její rizika]] — způsoby učení, rizika, obrana a pravidla pro AI.

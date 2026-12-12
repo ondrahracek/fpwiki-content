@@ -3,7 +3,7 @@ title: Přehled — Fakulta podnikatelská VUT v Brně
 type: overview
 tags: [fp-vut, prehled]
 created: 2026-04-10
-updated: 2026-12-08
+updated: 2026-12-12
 ---
 
 # Přehled — Fakulta podnikatelská VUT v Brně
@@ -11,6 +11,8 @@ updated: 2026-12-08
 Tato wiki slouží jako znalostní báze pro studium na Fakultě podnikatelské VUT v Brně. Obsahuje shrnutí přednášek, skripta, poznámky a propojená témata napříč kurzy.
 
 ## Kurzy
+
+- [[imprk|Management průmyslových řešení (ImprK)]] — průmyslové řízení, sítě, odolnost, datová centra a zabezpečení digitální výroby.
 
 - [[ipmrk|Pokročilé metody v rozhodování (IpmrK)]] — fuzzy logika, neuronové sítě, genetické algoritmy, evoluční algoritmy, teorie chaosu, optimalizace, datamining, predikce. Garant: prof. Dostál. 13 zdrojů zpracováno.
 - [[imork|Management oborových řešení (ImorK)]] — ISMS, kybernetická bezpečnost, oborová řešení (zdravotnictví, energetika, doprava, automotive, ISP). Garant: Ing. Novák. 34 zdrojů zpracováno.
@@ -65,3 +67,9 @@ Integrace a automatizace zlepšují předávání dat a opakovanou práci; audit
 ## Operační a systémová analýza (IosaK)
 
 V [[iosak|Operační a systémové analýze]] si na konkrétních příkladech vybereš [[iosak-system-a-rozhodovani|počet náhradních dílů]], najdeš [[iosak-sitova-analyza|práci, která určuje termín projektu]], ověříš [[iosak-predikce-casovych-rad|předpověď spotřeby]] nebo vysvětlíš [[iosak-klasifikacni-stromy|chyby klasifikátoru]]. Na postupy z kapitol odkazují řešení ve [[iosak-procvicovani|dvou sadách úloh]].
+
+## Management průmyslových řešení (ImprK)
+
+Z [[imprk|rozcestníku ImprK]] vedou odkazy na odpovědi k průmyslovému řízení, SCADA, odolnosti sítí, datovým centrům, cloudové bezpečnosti a IoT. Kapitoly pokračují postupy obnovy, řízením přístupu a riziky umělé inteligence.
+
+Kapitoly vysvětlují anglické názvy zkratek tam, kde se používají. Na obrázcích můžeš sledovat třeba [[imprk-prumyslovy-ethernet|kabel od rozvaděče k automatizačnímu ostrůvku]] nebo [[imprk-scada|měření od čidla k obsluze]].
