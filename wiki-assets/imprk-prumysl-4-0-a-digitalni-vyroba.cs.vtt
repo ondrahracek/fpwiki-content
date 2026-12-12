@@ -1,0 +1,155 @@
+WEBVTT
+
+00:00:00.130 --> 00:00:03.210
+Linka právě dokončila sérii kulatých
+dílů.
+
+00:00:03.250 --> 00:00:05.690
+Další zakázka potřebuje hranaté.
+
+00:00:05.810 --> 00:00:10.690
+Stanice musí vědět, co má s každým kusem
+udělat a jestli už prošel kontrolou.
+
+00:00:11.090 --> 00:00:13.650
+Kód na dílu pomůže dohledat jeho záznam.
+
+00:00:13.970 --> 00:00:17.320
+Čidlo hlásí výsledek, automat řídí
+operaci a
+
+00:00:17.330 --> 00:00:20.000
+nadřazený systém sleduje zakázku.
+
+00:00:20.010 --> 00:00:24.560
+Průmysl čtyři nula propojuje
+automatizaci, komunikaci a zpracování
+
+00:00:24.570 --> 00:00:28.770
+dat tak, aby spolu tato místa dokázala
+koordinovat výrobu.
+
+00:00:28.930 --> 00:00:33.170
+Podnikové plánování ERP určí zakázku a
+potřebné zdroje.
+
+00:00:33.570 --> 00:00:36.850
+Výrobní systém MES sleduje jednotlivé
+operace.
+
+00:00:37.250 --> 00:00:42.330
+Skladový systém WMS ví, kde leží
+materiál a kolik ho zbývá.
+
+00:00:42.790 --> 00:00:47.260
+Představte si, že kontrolní stanici
+můžeme vyjmout a vyměnit jako celý
+
+00:00:47.270 --> 00:00:48.710
+funkční díl linky.
+
+00:00:49.190 --> 00:00:54.870
+Její připojení musí pasovat mechanicky i
+elektricky a musí si rozumět s řízením.
+
+00:00:55.030 --> 00:00:57.510
+Takové uspořádání je modulární.
+
+00:00:57.910 --> 00:01:00.940
+Když potřebujeme vyrábět víc kusů,
+můžeme přidat
+
+00:01:00.950 --> 00:01:02.750
+druhou stanici vedle první.
+
+00:01:02.870 --> 00:01:05.540
+Kapacita stoupne, pokud vyšší tok
+zvládne i
+
+00:01:05.550 --> 00:01:07.590
+dopravník a navazující kontrola.
+
+00:01:07.910 --> 00:01:09.950
+To je škálovatelnost.
+
+00:01:10.070 --> 00:01:13.220
+Když se mění jen tvar dílu, upravíme na
+stávající
+
+00:01:13.230 --> 00:01:15.190
+stanici program nebo nastavení.
+
+00:01:15.510 --> 00:01:17.670
+Tím si poradí s hranatým kusem.
+
+00:01:17.830 --> 00:01:22.310
+Této schopnosti přizpůsobit se jinému
+výrobku říkáme flexibilita.
+
+00:01:22.530 --> 00:01:27.370
+Průmysl pět nula zdůrazňuje člověka,
+udržitelnost a odolnost.
+
+00:01:27.410 --> 00:01:32.280
+U stejné linky řešíme, jak ji obsluha
+kontroluje, kolik materiálu a energie
+
+00:01:32.290 --> 00:01:34.770
+spotřebuje a jak pokračuje při poruše.
+
+00:01:35.170 --> 00:01:39.890
+Kobot je kolaborativní robot, navržený
+pro určité formy práce s člověkem.
+
+00:01:40.130 --> 00:01:44.130
+Může například přidržovat díl, zatímco
+člověk kontroluje povrch.
+
+00:01:44.370 --> 00:01:48.160
+Na konkrétním pracovišti se jeho
+bezpečnost posuzuje podle pohybu,
+
+00:01:48.170 --> 00:01:50.370
+nástroje a způsobu spolupráce.
+
+00:01:50.823 --> 00:01:54.493
+Obsluha chce zvýšit rychlost stanice,
+ale potřebuje vědět, co
+
+00:01:54.503 --> 00:01:56.663
+to udělá s navazující kontrolou.
+
+00:01:56.743 --> 00:02:01.103
+Nejdřív se podívá do modelu, který
+dostává měření ze skutečného stroje.
+
+00:02:01.143 --> 00:02:06.063
+Takový propojený model je digitální
+dvojče, anglicky digital twin.
+
+00:02:06.183 --> 00:02:10.623
+Nové nastavení můžeme v modelu vyzkoušet
+a výsledek porovnat s měřením.
+
+00:02:10.663 --> 00:02:14.693
+Před nasazením záleží na tom, jestli
+model odpovídá provozu.
+
+00:02:14.703 --> 00:02:18.623
+Úprava modelu sama o sobě ještě nemusí
+změnit skutečný stroj.
+
+00:02:18.663 --> 00:02:21.663
+Propojení má smysl jen se správnými
+údaji.
+
+00:02:21.703 --> 00:02:27.503
+Hlídáme původ a stáří měření, přístup k
+modelu a oprávnění k případnému povelu.
+
+00:02:27.543 --> 00:02:30.583
+Obsluha nakonec ověří nový program na
+hranatém dílu
+
+00:02:30.823 --> 00:02:33.143
+a kontrolní stanice potvrdí výsledek.

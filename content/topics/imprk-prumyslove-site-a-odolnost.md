@@ -11,6 +11,8 @@ updated: 2026-12-12
 
 Výpadek komunikace v továrně může zastavit část výroby, i když jsou samotné stroje v pořádku. Odolná síť proto potřebuje vhodné kabely a zařízení, náhradní cesty i plán, jak provoz obnovit. Samotné zdvojení prvku ještě nestačí: obě větve mohou záviset na jednom napájecím přívodu.
 
+![[imprk-prumyslove-site-a-odolnost.mp4|Výukové video · 3 min 18 s]]
+
 ## Dostupnost a odolnost
 
 **Dostupnost** vyjadřuje, zda lze službu použít, když ji potřebujeme. Ovlivňuje ji četnost poruch i doba opravy. U jednoduchého modelu opravovaného zařízení se používá vztah $A = MTBF/(MTBF + MTTR)$:

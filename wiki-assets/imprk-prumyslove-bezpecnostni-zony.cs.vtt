@@ -1,0 +1,219 @@
+WEBVTT
+
+00:00:00.130 --> 00:00:03.930
+Vedoucí výroby chce z kanceláře vidět
+počet kusů na lince.
+
+00:00:04.050 --> 00:00:06.450
+Ten údaj potřebuje jeho aplikace.
+
+00:00:06.610 --> 00:00:11.730
+Kancelářský počítač ale nemá potřebný
+důvod měnit nastavení samotného stroje.
+
+00:00:11.890 --> 00:00:14.690
+Jak předat jen to, co provoz potřebuje?
+
+00:00:14.850 --> 00:00:19.570
+Zařízení s podobnými požadavky na
+ochranu seskupíme do bezpečnostní zóny.
+
+00:00:19.730 --> 00:00:23.320
+Podnikové aplikace patří do podnikové
+sítě IT.
+
+00:00:23.330 --> 00:00:27.800
+Řídicí automaty patří k provozním
+technologiím, anglicky Operational
+
+00:00:27.810 --> 00:00:30.410
+Technology, zkráceně OT.
+
+00:00:30.530 --> 00:00:34.610
+Mezi zónami si vyznačíme, kdo potřebuje
+komu poslat jaká data.
+
+00:00:35.090 --> 00:00:38.290
+Na hranici povolíme jen odůvodněné
+spojení.
+
+00:00:38.450 --> 00:00:43.120
+Pro počet kusů například dovolíme
+předávání vybraného měření do dohledu a
+
+00:00:43.130 --> 00:00:44.850
+do podnikové aplikace.
+
+00:00:45.010 --> 00:00:49.970
+Před nasazením ověříme, že omezení
+nebrání nezbytnému řízení výroby.
+
+00:00:50.423 --> 00:00:55.303
+Službu pro předávání měření můžeme
+umístit do oddělené mezilehlé zóny.
+
+00:00:55.543 --> 00:00:59.703
+Anglicky Demilitarized Zone neboli DMZ.
+
+00:01:00.023 --> 00:01:03.293
+Výroba předá údaje sem a podniková
+strana si je
+
+00:01:03.303 --> 00:01:05.663
+odsud přečte podle povolených pravidel.
+
+00:01:05.783 --> 00:01:10.093
+Při zapojení s jedním firewallem má
+tento firewall tři rozhraní.
+
+00:01:10.103 --> 00:01:15.063
+Jedno vede k výrobě, další do DMZ a
+třetí do podnikové sítě.
+
+00:01:15.223 --> 00:01:17.863
+Všechna spojení kontroluje jedno
+zařízení.
+
+00:01:18.263 --> 00:01:21.863
+V druhé variantě je DMZ mezi dvěma
+firewally.
+
+00:01:22.023 --> 00:01:24.103
+Každý hlídá jednu hranici.
+
+00:01:24.263 --> 00:01:29.503
+Pokud jsou oba za sebou na téže trase,
+výpadek jednoho stále trasu přeruší.
+
+00:01:29.703 --> 00:01:32.573
+Pro zálohu bychom potřebovali další
+cestu nebo
+
+00:01:32.583 --> 00:01:35.303
+náhradní prvek v odpovídajícím zapojení.
+
+00:01:35.497 --> 00:01:37.577
+Firewall rozhoduje podle pravidel.
+
+00:01:37.817 --> 00:01:41.977
+Adresy a port určí, s kým a jakou
+službou se komunikuje.
+
+00:01:42.057 --> 00:01:45.567
+U stavového firewallu záleží také na
+tom, jestli síťová
+
+00:01:45.577 --> 00:01:48.007
+zpráva patří do navázaného spojení.
+
+00:01:48.017 --> 00:01:51.737
+Na stejném portu mohou projít různé
+funkce průmyslového protokolu.
+
+00:01:52.057 --> 00:01:56.447
+Aplikační firewall s hloubkovou
+kontrolou paketů, Deep Packet Inspection
+
+00:01:56.457 --> 00:02:00.607
+neboli DPI, může u podporovaného
+protokolu poznat rozdíl
+
+00:02:00.617 --> 00:02:03.207
+mezi čtením a změnou nastavení.
+
+00:02:03.217 --> 00:02:07.737
+Pro naši cestu povolíme čtení měření a
+nepovolený povel zamítneme.
+
+00:02:07.817 --> 00:02:11.297
+Permit znamená povolit, deny zamítnout.
+
+00:02:11.337 --> 00:02:14.737
+Ostatní komunikaci necháme ve výchozím
+stavu zakázanou.
+
+00:02:14.777 --> 00:02:18.377
+Funkci pravidel i vliv na zpoždění si
+předem ověříme.
+
+00:02:18.857 --> 00:02:21.937
+Dohled může získávat kopii provozu z
+přepínače.
+
+00:02:21.977 --> 00:02:25.777
+Když systém najde podezřelou komunikaci,
+upozorní obsluhu.
+
+00:02:25.817 --> 00:02:31.617
+To je Intrusion Detection System,
+zkráceně IDS, systém detekce průniku.
+
+00:02:31.657 --> 00:02:36.697
+IPS znamená Intrusion Prevention System,
+systém prevence průniku.
+
+00:02:36.937 --> 00:02:40.927
+V průchozím zapojení může podezřelou
+komunikaci přímo zastavit.
+
+00:02:40.937 --> 00:02:45.167
+Pokud omylem zastaví povolený provoz,
+může tím ovlivnit výrobu.
+
+00:02:45.177 --> 00:02:48.457
+Proto zásah posuzujeme v souvislosti s
+reálným provozem.
+
+00:02:48.663 --> 00:02:51.453
+Servisní technik se připojuje z
+notebooku.
+
+00:02:51.463 --> 00:02:56.823
+VPN, Virtual Private Network, mu vytvoří
+chráněný tunel k firemní bráně.
+
+00:02:56.983 --> 00:03:02.023
+Ještě ověříme, kdo se připojil a která
+zařízení vůbec smí spravovat.
+
+00:03:02.103 --> 00:03:06.503
+Pokud spolu spojujeme dvě pobočky, konce
+tunelu jsou na jejich branách.
+
+00:03:06.903 --> 00:03:11.663
+V obou případech má ochrana přenosu a
+rozhodnutí o přístupu vlastní úlohu.
+
+00:03:12.123 --> 00:03:15.153
+V části výroby můžeme potřebovat
+výhradně posílat
+
+00:03:15.163 --> 00:03:17.163
+údaje ven do monitoringu.
+
+00:03:17.323 --> 00:03:21.003
+Datová dioda fyzicky dovolí přenos jen
+jedním směrem.
+
+00:03:21.163 --> 00:03:26.003
+Po tomto kanálu může odejít měření,
+povel se jím do výroby nevrátí.
+
+00:03:26.283 --> 00:03:29.563
+Dioda sama neurčuje, jestli je obsah
+měření správný.
+
+00:03:29.963 --> 00:03:33.483
+Kontrolu ostatních cest a služeb stále
+potřebujeme.
+
+00:03:33.563 --> 00:03:36.643
+Vedoucí teď ve své aplikaci vidí počet
+kusů.
+
+00:03:36.763 --> 00:03:39.473
+Cesta k jeho přehledu přitom nedává
+kancelářskému
+
+00:03:39.483 --> 00:03:41.643
+počítači přímé řízení linky.

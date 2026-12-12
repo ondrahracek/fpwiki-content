@@ -1,0 +1,157 @@
+WEBVTT
+
+00:00:00.130 --> 00:00:03.890
+Servisní technik chce z notebooku
+otevřít diagnostiku linky.
+
+00:00:03.970 --> 00:00:08.040
+Potřebuje přečíst stav stroje, aby
+zjistil, proč se zastavil.
+
+00:00:08.050 --> 00:00:11.720
+Účet sám o sobě ještě neříká, jestli je
+správné povolit tuto
+
+00:00:11.730 --> 00:00:13.530
+činnost z tohoto zařízení.
+
+00:00:13.570 --> 00:00:18.440
+Zero Trust posuzuje konkrétní požadavek
+podle identity, stavu zařízení,
+
+00:00:18.450 --> 00:00:21.170
+požadované aplikace a dalších okolností.
+
+00:00:21.330 --> 00:00:23.650
+Autentizace ověří, kdo žádá.
+
+00:00:23.890 --> 00:00:26.480
+Autorizace rozhodne, co smí.
+
+00:00:26.490 --> 00:00:30.010
+Vícefaktorové ověření pomůže potvrdit
+přihlášení.
+
+00:00:30.050 --> 00:00:32.640
+Rozsah přístupu určujeme zvlášť.
+
+00:00:32.650 --> 00:00:35.760
+Povolíme jen potřebnou aplikaci a jen
+čtení.
+
+00:00:35.770 --> 00:00:40.560
+Když se během práce změní stav notebooku
+nebo oprávnění technika, může systém
+
+00:00:40.570 --> 00:00:43.570
+žádost znovu posoudit a relaci ukončit.
+
+00:00:44.023 --> 00:00:47.813
+Žádost zachytí brána, která později
+výsledek vynutí.
+
+00:00:47.823 --> 00:00:51.453
+Je to Policy Enforcement Point, zkráceně
+PEP.
+
+00:00:51.463 --> 00:00:54.263
+Pro rozhodnutí potřebujeme třeba
+identitu technika
+
+00:00:54.343 --> 00:00:56.413
+a výsledek kontroly notebooku.
+
+00:00:56.423 --> 00:00:58.853
+Ty dodá zdroj informací pro politiku.
+
+00:00:58.863 --> 00:01:02.733
+Rozhodne Policy Engine, tedy rozhodovací
+část politiky.
+
+00:01:02.743 --> 00:01:07.613
+Policy Administrator převede rozhodnutí
+na pokyn pro bránu a zařídí navázání
+
+00:01:07.623 --> 00:01:09.213
+nebo ukončení cesty.
+
+00:01:09.223 --> 00:01:13.783
+Společně tvoří Policy Decision Point,
+bod rozhodování o politice.
+
+00:01:13.997 --> 00:01:17.277
+Segmentace omezí cesty mezi částmi sítě.
+
+00:01:17.437 --> 00:01:20.827
+VPN může chránit přenos mezi notebookem
+a firmou.
+
+00:01:20.837 --> 00:01:24.987
+V našem případě ještě potřebujeme
+stanovit, která aplikace se technikovi
+
+00:01:24.997 --> 00:01:27.677
+otevře a k čemu v ní má oprávnění.
+
+00:01:27.757 --> 00:01:33.707
+Zero Trust Network Access, zkráceně
+ZTNA, může přístup zprostředkovat přímo
+
+00:01:33.717 --> 00:01:35.917
+ke službě, kterou povoluje politika.
+
+00:01:36.157 --> 00:01:39.157
+Technik se dostane k diagnostice
+konkrétní linky.
+
+00:01:39.197 --> 00:01:41.837
+Ostatní aplikace tím automaticky
+nezíská.
+
+00:01:42.290 --> 00:01:44.640
+Technik se příště připojí z pobočky.
+
+00:01:44.650 --> 00:01:49.560
+SASE, Secure Access Service Edge,
+spojuje řízení síťových cest a
+
+00:01:49.570 --> 00:01:52.360
+bezpečnostní kontroly do jedné
+architektury.
+
+00:01:52.370 --> 00:01:55.570
+Služba může použít blízký bod, kde
+provoz převezme
+
+00:01:55.730 --> 00:01:57.760
+a uplatní pravidla přístupu.
+
+00:01:57.770 --> 00:02:00.760
+Síťovou cestu mezi místy může spravovat
+softwarově
+
+00:02:00.770 --> 00:02:03.690
+definovaná rozlehlá síť, SD-WAN.
+
+00:02:03.730 --> 00:02:07.960
+Bezpečnostní služby pak mohou například
+omezovat přístup na web, provádět
+
+00:02:07.970 --> 00:02:11.890
+firewallové kontroly nebo řídit přístup
+k vybrané aplikaci.
+
+00:02:12.097 --> 00:02:17.377
+Při zavádění ve výrobě ověříme zpoždění
+i to, co se stane při výpadku služby.
+
+00:02:17.777 --> 00:02:21.537
+Bezpečné místní řízení má zůstat
+dostupné podle návrhu.
+
+00:02:21.617 --> 00:02:26.127
+V našem příkladu technik přečetl jen
+potřebnou diagnostiku a po skončení se
+
+00:02:26.137 --> 00:02:28.097
+jeho omezený přístup zavřel.

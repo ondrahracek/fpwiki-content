@@ -1,0 +1,348 @@
+WEBVTT
+
+00:00:00.130 --> 00:00:02.930
+V e-shopu právě potvrzujete objednávku.
+
+00:00:03.010 --> 00:00:07.530
+V budově, odkud e-shop běží, v tu chvíli
+vypadne přívod elektřiny.
+
+00:00:07.650 --> 00:00:10.770
+Co musí dál fungovat, aby se vám
+potvrzení zobrazilo?
+
+00:00:11.090 --> 00:00:13.210
+Ve stojanech v sále jsou servery.
+
+00:00:13.250 --> 00:00:16.570
+Ty zpracují objednávku a zapíšou ji do
+úložiště.
+
+00:00:16.610 --> 00:00:21.440
+Datové centrum soustřeďuje výpočetní
+výkon a datová úložiště a zajišťuje
+
+00:00:21.450 --> 00:00:24.170
+podmínky, aby z nich šlo poskytovat
+služby.
+
+00:00:24.210 --> 00:00:28.680
+K těm podmínkám patří proud, odvod tepla
+a síť, po které se
+
+00:00:28.690 --> 00:00:30.370
+potvrzení dostane až k vám.
+
+00:00:30.823 --> 00:00:32.503
+Začneme u objednávky.
+
+00:00:32.583 --> 00:00:37.423
+Servery, jejich síť a úložiště patří k
+zákaznické infrastruktuře.
+
+00:00:37.463 --> 00:00:40.223
+Právě přes ni zákazník využívá službu.
+
+00:00:40.263 --> 00:00:44.983
+Aby mohl server běžet, někdo mu musí
+dodávat elektřinu a odvádět teplo.
+
+00:00:45.223 --> 00:00:49.303
+To je úloha technologické, nebo také
+výrobní infrastruktury.
+
+00:00:49.383 --> 00:00:52.783
+Obsluha má vlastní síť pro komunikaci a
+správu.
+
+00:00:52.823 --> 00:00:55.583
+Té říkáme provozní infrastruktura.
+
+00:00:55.703 --> 00:01:00.453
+Zákazník zadává objednávku, zatímco
+technik na svém pracovišti sleduje,
+
+00:01:00.463 --> 00:01:02.503
+jestli je v sále všechno v pořádku.
+
+00:01:02.697 --> 00:01:04.367
+Přívod ze sítě právě vypadl.
+
+00:01:04.377 --> 00:01:08.457
+Generátor má palivo, ale potřebuje čas,
+aby se rozběhl.
+
+00:01:08.697 --> 00:01:10.617
+Kdo mezitím napájí server?
+
+00:01:10.697 --> 00:01:15.657
+Okamžitě pomůže bateriový nepřerušitelný
+zdroj, zkráceně UPS.
+
+00:01:15.737 --> 00:01:19.967
+Jeho baterie musí dodat potřebný výkon a
+vydržet až do přepnutí.
+
+00:01:19.977 --> 00:01:23.017
+Vyšší odběr tedy může dobu překlenutí
+zkrátit.
+
+00:01:23.097 --> 00:01:27.417
+Když je generátor připravený,
+automatický přepínač zdrojů, zkráceně
+
+00:01:27.497 --> 00:01:30.417
+ATS, přepojí přívod na generátor.
+
+00:01:30.457 --> 00:01:34.657
+Ten pak dodává energii déle, dokud má
+palivo a je provozuschopný.
+
+00:01:34.697 --> 00:01:36.937
+Objednávka se může zpracovat dál.
+
+00:01:37.017 --> 00:01:40.567
+Ale pokud při výpadku stojí chlazení,
+sál se začne ohřívat
+
+00:01:40.577 --> 00:01:42.217
+i se zapnutými servery.
+
+00:01:42.690 --> 00:01:44.850
+Podívejte se mezi dvě řady stojanů.
+
+00:01:45.090 --> 00:01:46.770
+Jejich čela jsou proti sobě.
+
+00:01:47.010 --> 00:01:51.450
+Doprostřed přichází chladný vzduch, v
+tomto sále z otvorů v podlaze.
+
+00:01:51.490 --> 00:01:54.370
+Proto se tomuto prostoru říká studená
+ulička.
+
+00:01:54.610 --> 00:01:57.560
+Ventilátory nasávají vzduch čelem do
+serveru.
+
+00:01:57.570 --> 00:02:01.730
+Vzduch při průchodu odebere teplo a
+zezadu vyjde do horké uličky.
+
+00:02:01.890 --> 00:02:04.130
+Teplý vzduch se vrací k chlazení.
+
+00:02:04.210 --> 00:02:08.720
+Když oba proudy oddělíme a zaslepíme
+mezery ve stojanech, teplý vzduch se
+
+00:02:08.730 --> 00:02:10.730
+méně vrací přímo před servery.
+
+00:02:10.770 --> 00:02:15.330
+Také chlazení proto potřebuje dohled a
+napájení odpovídající návrhu.
+
+00:02:15.530 --> 00:02:19.850
+Chlazení udrželo servery v chodu, ale
+samo něco spotřebovalo.
+
+00:02:20.010 --> 00:02:23.200
+Představme si, že za jeden den
+spotřebovalo centrum
+
+00:02:23.210 --> 00:02:25.720
+celkem sto padesát kilowatthodin.
+
+00:02:25.730 --> 00:02:30.890
+Z toho servery, úložiště a síťové
+vybavení dohromady spotřebovaly sto.
+
+00:02:31.050 --> 00:02:34.490
+Celkovou energii vydělíme energií
+samotného IT.
+
+00:02:34.890 --> 00:02:38.400
+Sto padesát děleno stem je jedna celá
+pět.
+
+00:02:38.410 --> 00:02:40.330
+Tomuto poměru se říká PUE.
+
+00:02:40.650 --> 00:02:43.680
+Na jednu kilowatthodinu pro IT tedy
+připadla ještě
+
+00:02:43.690 --> 00:02:46.490
+půl kilowatthodiny pro podpůrný provoz.
+
+00:02:46.570 --> 00:02:50.200
+Když nás místo celkové energie zajímá
+voda, vztáhneme k
+
+00:02:50.210 --> 00:02:52.410
+energii IT spotřebu vody.
+
+00:02:52.490 --> 00:02:53.530
+To je WUE.
+
+00:02:53.770 --> 00:02:57.440
+Když řešíme emise z energie, vztáhneme k
+ní emise.
+
+00:02:57.450 --> 00:02:58.760
+To je CUE.
+
+00:02:58.770 --> 00:03:02.320
+Úspornější chlazení může spotřebovat víc
+vody, proto má
+
+00:03:02.330 --> 00:03:04.150
+smysl sledovat oba údaje.
+
+00:03:04.523 --> 00:03:06.553
+Server objednávku zapsal.
+
+00:03:06.563 --> 00:03:09.993
+Aby vám potvrzení dorazilo, potřebuje
+cestu ven.
+
+00:03:10.003 --> 00:03:14.073
+Dvě optické přípojky vypadají jako
+záloha, ale jestli vedou stejným
+
+00:03:14.083 --> 00:03:17.513
+výkopem, jediný zásah je může přerušit
+obě.
+
+00:03:17.523 --> 00:03:22.673
+S oddělenými trasami může druhá převzít
+provoz, pokud na něj stačí kapacitou.
+
+00:03:22.683 --> 00:03:25.193
+Podobný princip najdeme uvnitř sálu.
+
+00:03:25.203 --> 00:03:28.433
+V zapojení leaf–spine vede každý
+přepínač u serverů
+
+00:03:28.443 --> 00:03:30.873
+ke každému páteřnímu přepínači.
+
+00:03:30.883 --> 00:03:33.593
+Vzniká tak víc cest mezi servery.
+
+00:03:33.603 --> 00:03:36.073
+Sál chrání i fyzické překážky.
+
+00:03:36.083 --> 00:03:39.883
+Oprávnění projet bránou ještě nedává
+přístup ke stojanům.
+
+00:03:39.963 --> 00:03:44.483
+Obsluha sleduje například teplotu, únik
+vody a stav napájení.
+
+00:03:44.523 --> 00:03:48.043
+Když přijde varování, musí být jasné,
+kdo zasáhne.
+
+00:03:48.263 --> 00:03:52.693
+Představte si, že technik potřebuje
+vyměnit část rozvodu, přes kterou jde
+
+00:03:52.703 --> 00:03:53.783
+proud k serverům.
+
+00:03:54.023 --> 00:03:57.693
+Uptime Institute popisuje schopnosti
+takové infrastruktury ve čtyřech
+
+00:03:57.703 --> 00:04:00.213
+stupních, kterým říká Tier.
+
+00:04:00.223 --> 00:04:04.293
+Tier jedna má základní kapacitu a jednu
+distribuční cestu.
+
+00:04:04.303 --> 00:04:08.823
+Tier dva přidává rezervní součásti,
+třeba další chladicí jednotku.
+
+00:04:08.903 --> 00:04:12.253
+K serverům ale dál vede jediná
+distribuční cesta.
+
+00:04:12.263 --> 00:04:15.133
+Tier tři umožňuje souběžnou údržbu.
+
+00:04:15.143 --> 00:04:20.063
+Potřebný prvek lze plánovaně vyřadit
+kvůli údržbě a provoz IT pokračuje.
+
+00:04:20.183 --> 00:04:23.773
+V našem příkladu technik nejdřív
+připraví druhou cestu a pak
+
+00:04:23.783 --> 00:04:25.743
+vypne tu, na které pracuje.
+
+00:04:25.863 --> 00:04:30.423
+U Tier čtyři má provoz pokračovat i při
+jednotlivé uvažované poruše.
+
+00:04:30.583 --> 00:04:35.143
+Jedna cesta vypadne bez varování a
+provoz převezmou zbývající části.
+
+00:04:35.303 --> 00:04:40.103
+Výměna domluvená dopředu a náhlá porucha
+jsou dvě různé zkoušky.
+
+00:04:40.557 --> 00:04:44.067
+Už před stavbou se ve studii
+proveditelnosti zjišťuje, jestli
+
+00:04:44.077 --> 00:04:49.147
+lokalita nabídne dost energie, nezávislé
+síťové trasy a jestli je prostor i
+
+00:04:49.157 --> 00:04:51.237
+rozpočet na potřebné technologie.
+
+00:04:51.277 --> 00:04:54.547
+Při certifikaci se zvlášť posuzuje
+návrh, skutečně
+
+00:04:54.557 --> 00:04:57.597
+postavené zařízení a udržitelnost
+provozu.
+
+00:04:57.677 --> 00:05:00.267
+Výkres ukáže zamýšlené zapojení.
+
+00:05:00.277 --> 00:05:02.797
+Zkouška prověří postavenou zálohu.
+
+00:05:02.877 --> 00:05:07.917
+V provozu pak rozhodují údržba, postupy
+a lidé, kteří je zvládnou provést.
+
+00:05:08.317 --> 00:05:09.837
+A co naše objednávka?
+
+00:05:09.917 --> 00:05:14.627
+Pokud po výpadku UPS překlene start
+generátoru, dál funguje chlazení a
+
+00:05:14.637 --> 00:05:18.547
+zůstane průchozí síťová trasa, potvrzení
+může dorazit.
+
+00:05:18.557 --> 00:05:20.827
+Zákazník vidí jedinou službu.
+
+00:05:20.837 --> 00:05:25.357
+Datové centrum se stará, aby všechny
+její potřebné části fungovaly společně.

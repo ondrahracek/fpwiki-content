@@ -11,6 +11,8 @@ updated: 2026-12-12
 
 Snímač u lisu změří rozměr dílu. Údaj má dorazit do dispečinku, i když se u stroje třese kabel nebo kolem létá prach. **Průmyslový Ethernet** využívá ethernetovou komunikaci v takovém provozu. Při návrhu se zohledňuje prostředí, požadovaná odezva a dostupnost celé trasy.
 
+![[imprk-prumyslovy-ethernet.mp4|Výukové video · 3 min 10 s]]
+
 ## MICE a automatizační ostrůvek
 
 **MICE** rozděluje vnější vlivy na čtyři samostatně hodnocené oblasti. Každá se označuje třídou 1 až 3 podle rostoucí náročnosti prostředí:

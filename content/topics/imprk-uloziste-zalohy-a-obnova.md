@@ -11,6 +11,8 @@ updated: 2026-12-12
 
 Zaměstnanec omylem smaže sdílený dokument. Aby ho firma získala zpět, potřebuje použitelnou kopii a postup obnovy. Volba úložiště, zálohování a plánu obnovy vychází z významu dat a požadované dostupnosti služby.
 
+![[imprk-uloziste-zalohy-a-obnova.mp4|Výukové video · 4 min 5 s]]
+
 ## Jak lze data ukládat
 
 | Přístup | Co používá aplikace | K čemu se hodí |

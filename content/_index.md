@@ -295,12 +295,14 @@ Katalog všech stránek wiki. Aktualizováno při každé změně.
 
 ## Témata — ImprK
 
+Každé téma obsahuje výukové video s českými titulky.
+
 - [[imprk-prumyslove-rizeni-a-bezpecnost|Průmyslové řízení a jeho bezpečnost]] — význam zkratek, obrana do hloubky a hodnocení produktů.
 - [[imprk-prumyslovy-ethernet|Průmyslový Ethernet a síťové prostředí]] — cesta kabelu k automatizačnímu ostrůvku, MICE a síťové vrstvy L1 až L3.
 - [[imprk-prumyslove-site-a-odolnost|Odolnost průmyslových sítí]] — redundance spojů, zařízení a napájení, dostupnost a MCN.
 - [[imprk-scada|SCADA a řízení průmyslových procesů]] — cesta měření, alarm a zásah obsluhy, řízení a DPI.
-- [[imprk-datova-centra|Datová centra]] — tři infrastruktury, Tier, certifikace a podpůrné technologie.
-- [[imprk-virtualizace-a-kontejnery|Virtualizace a kontejnery]] — hypervizor, ochrana virtuální sítě, obnova prostředí a orchestrace.
+- [[imprk-datova-centra|Datová centra]] — tři infrastruktury, Tier, certifikace a provoz při výpadku napájení.
+- [[imprk-virtualizace-a-kontejnery|Virtualizace a kontejnery]] — hypervizor, ochrana a obnova virtuálního prostředí, Dockerfile, image a orchestrace.
 - [[imprk-uloziste-zalohy-a-obnova|Úložiště, zálohy a obnova]] — NAS a SAN, zálohovací služby, pravidlo 3-2-1-1-0 a zkoušky obnovy.
 - [[imprk-cloud-a-ochrana-dat|Cloud a ochrana dat]] — pravidla poskytovatele, sdílená odpovědnost a ochrana cloudových služeb a dat.
 - [[imprk-prumyslove-bezpecnostni-zony|Průmyslové zóny a firewally]] — segmentace, zapojení DMZ, pravidla firewallu a jednosměrný přenos.

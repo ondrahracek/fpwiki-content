@@ -11,6 +11,8 @@ updated: 2026-12-12
 
 Linka má po sérii kulatých dílů vyrobit hranaté. Stanice potřebují vědět, jakou zakázku právě plní, co s každým kusem udělat a jestli prošel kontrolou. **Průmysl 4.0** propojuje automatizaci, komunikaci a zpracování dat, aby na takové informace mohla výroba reagovat.
 
+![[imprk-prumysl-4-0-a-digitalni-vyroba.mp4|Výukové video · 2 min 34 s]]
+
 ## Od stroje k propojené výrobě
 
 Na dílu může být označení, podle kterého se dohledá jeho postup a provedené operace. Čidlo hlásí stav, řídicí systém provede operaci a nadřazené systémy údaje využijí pro dohled a plánování.

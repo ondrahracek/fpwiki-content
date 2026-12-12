@@ -11,6 +11,8 @@ updated: 2026-12-12
 
 Když v nádrži klesne hladina, snímač pošle měření regulátoru a ten může otevřít přítokový ventil. Operátor sleduje stav a podle potřeby zasáhne. Chybné měření, zpožděný povel nebo výpadek napájení může změnit to, co se skutečně děje s vodou v nádrži.
 
+![[imprk-prumyslove-rizeni-a-bezpecnost.mp4|Výukové video · 3 min 39 s]]
+
 ![[imprk-prumyslove-rizeni-a-bezpecnost.png|Snímač hlásí hladinu regulátoru. Regulátor ovládá ventil, který mění přítok do nádrže.]]
 
 ## OT a průmyslové řídicí systémy

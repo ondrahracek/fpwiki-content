@@ -11,6 +11,8 @@ updated: 2026-12-12
 
 Motor se během směny postupně zahřívá. Čidlo posílá měření do aplikace pro údržbu a obsluha z průběhu pozná, že je čas motor zkontrolovat. Rozhodnutí závisí na čidle, spojení i tom, zda je údaj správný a dorazí včas.
 
+![[imprk-iot-a-prumyslova-data.mp4|Výukové video · 3 min 3 s]]
+
 ## IoT a průmyslové IoT
 
 - **IoT** (*Internet of Things*) — internet věcí. Fyzická zařízení mohou měřit okolí, zpracovávat a předávat údaje nebo podle povelu něco udělat. Senzor, brána a aplikace mohou spolupracovat v uzavřené síti.

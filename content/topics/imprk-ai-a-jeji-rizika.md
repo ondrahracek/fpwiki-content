@@ -11,6 +11,8 @@ updated: 2026-12-12
 
 Systém může podle snímku upozornit na možnou výrobní vadu nebo pomoci bezpečnostnímu analytikovi vybrat podezřelé události. V obou případech dokáže urychlit práci, ale může se mýlit. Pro posouzení výsledku je třeba znát jeho účel, data, omezení a následky chyby.
 
+![[imprk-ai-a-jeji-rizika.mp4|Výukové video · 3 min 31 s]]
+
 ## AI, strojové a hluboké učení
 
 **AI** (*Artificial Intelligence*, umělá inteligence) je široká oblast vytváření systémů, které zpracovávají vstupy a vytvářejí výstupy, jako jsou předpovědi, doporučení nebo obsah, pro určité cíle. Nemusí přitom napodobovat lidské myšlení. Některé systémy používají výslovně zapsaná pravidla, jiné se učí z dat.

@@ -1,0 +1,271 @@
+WEBVTT
+
+00:00:00.130 --> 00:00:05.610
+Ve čtvrtek v devět otevřete sdílenou
+složku a zjistíte, že rozpočet zmizel.
+
+00:00:05.650 --> 00:00:07.490
+Kolega ho omylem smazal.
+
+00:00:07.890 --> 00:00:11.000
+Firma potřebuje vrátit stav, se kterým
+včera skončila.
+
+00:00:11.010 --> 00:00:12.090
+Kde ho najde?
+
+00:00:12.210 --> 00:00:15.010
+Rozpočet byl jeden soubor ve sdílené
+složce.
+
+00:00:15.250 --> 00:00:18.090
+Takové soubory může týmu poskytovat NAS.
+
+00:00:18.130 --> 00:00:22.410
+Network Attached Storage znamená
+úložiště připojené k síti.
+
+00:00:22.450 --> 00:00:25.090
+Počítač si z něj otevře soubor podle
+názvu.
+
+00:00:25.330 --> 00:00:28.960
+Server účetnictví může potřebovat celý
+diskový svazek.
+
+00:00:28.970 --> 00:00:33.200
+Úložná síť SAN, Storage Area Network, ho
+propojí s polem,
+
+00:00:33.210 --> 00:00:35.290
+které mu poskytuje bloky disku.
+
+00:00:35.330 --> 00:00:38.360
+Objektové úložiště zase nabízí data jako
+objekty
+
+00:00:38.370 --> 00:00:40.930
+s identifikátorem, přes rozhraní služby.
+
+00:00:41.390 --> 00:00:44.980
+Správce vidí, že rozpočet zmizel i na
+druhém zařízení.
+
+00:00:44.990 --> 00:00:49.150
+To přebíralo změny z prvního, aby při
+poruše dokázalo převzít provoz.
+
+00:00:49.310 --> 00:00:51.270
+Tomu říkáme replikace.
+
+00:00:51.310 --> 00:00:53.830
+V tomto případě přenesla i smazání.
+
+00:00:53.870 --> 00:00:58.020
+Archiv uchovává historické verze, třeba
+rozpočty uzavřených let.
+
+00:00:58.030 --> 00:01:02.420
+Abychom vrátili rozpracovaný rozpočet,
+potřebujeme použitelnou zálohu.
+
+00:01:02.430 --> 00:01:06.260
+Tu chráníme stejně jako původní data,
+včetně účtů správce
+
+00:01:06.270 --> 00:01:07.830
+a přístupu ke kopiím.
+
+00:01:07.870 --> 00:01:11.510
+Podobně pole RAID pomůže ustát některé
+poruchy disku.
+
+00:01:11.550 --> 00:01:15.470
+Smazaný rozpočet ale hledáme v kopii
+vytvořené k obnově dat.
+
+00:01:15.663 --> 00:01:18.303
+Spočítejme, kde má firma rozpočet.
+
+00:01:18.383 --> 00:01:20.183
+Provozní soubor je na disku.
+
+00:01:20.223 --> 00:01:24.303
+Na jiném disku leží záloha a třetí kopie
+je na pásce.
+
+00:01:24.383 --> 00:01:29.663
+To jsou tři kopie včetně původní a dva
+různé typy médií, disk a páska.
+
+00:01:29.983 --> 00:01:33.013
+Páska je v jiné budově, takže místní
+havárie ji
+
+00:01:33.023 --> 00:01:35.063
+nezasáhne společně se zbytkem.
+
+00:01:35.103 --> 00:01:37.463
+Je navíc odpojená od provozní sítě.
+
+00:01:37.503 --> 00:01:42.533
+Tato jediná páska tedy splňuje požadavek
+na jednu kopii mimo lokalitu i na jednu
+
+00:01:42.543 --> 00:01:44.543
+offline nebo neměnnou kopii.
+
+00:01:44.863 --> 00:01:46.463
+Poslední číslo je nula.
+
+00:01:46.703 --> 00:01:48.983
+Znamená nula chyb při ověření.
+
+00:01:49.023 --> 00:01:53.733
+Před obnovou potřebujeme zjistit, jestli
+pásku přečteme a jestli rozpočet z
+
+00:01:53.743 --> 00:01:56.063
+obnovené kopie opravdu otevřeme.
+
+00:01:56.523 --> 00:01:58.963
+V pondělí se uloží celý rozpočet.
+
+00:01:59.003 --> 00:02:02.083
+V úterý přibude nákup a ve středu
+doprava.
+
+00:02:02.123 --> 00:02:04.163
+Při obnově chceme obě změny.
+
+00:02:04.203 --> 00:02:08.203
+Ptáme se proto, co přesně záloha v
+jednotlivé dny zachytila.
+
+00:02:08.283 --> 00:02:11.953
+Přírůstková záloha ukládá změny od
+poslední zálohy.
+
+00:02:11.963 --> 00:02:15.723
+Úterní přírůstek obsahuje nákup,
+středeční dopravu.
+
+00:02:15.883 --> 00:02:19.233
+Ke středečnímu stavu potřebujeme
+pondělní základ a
+
+00:02:19.243 --> 00:02:21.403
+oba přírůstky ve správném pořadí.
+
+00:02:21.643 --> 00:02:25.683
+Diferenciální záloha se dívá zpátky až k
+poslední úplné.
+
+00:02:25.723 --> 00:02:28.993
+Středeční soubor tak zahrnuje nákup i
+dopravu.
+
+00:02:29.003 --> 00:02:33.553
+Při obnově stačí pondělní úplná a
+středeční diferenciální.
+
+00:02:33.563 --> 00:02:35.643
+Úterní už potřebovat nebudeme.
+
+00:02:35.863 --> 00:02:37.143
+Vraťme se do čtvrtka.
+
+00:02:37.463 --> 00:02:39.063
+Rozpočet zmizel v devět.
+
+00:02:39.383 --> 00:02:43.093
+Firma připouští ztrátu nejvýš jedné
+hodiny změn, takže ještě
+
+00:02:43.103 --> 00:02:44.773
+přijme kopii z osmi.
+
+00:02:44.783 --> 00:02:46.813
+To je cílový bod obnovy.
+
+00:02:46.823 --> 00:02:51.623
+RPO je Recovery Point Objective a od
+výpadku ho čteme zpátky.
+
+00:02:52.023 --> 00:02:55.413
+Technicky má úložiště zase fungovat
+nejpozději v deset,
+
+00:02:55.423 --> 00:02:57.023
+jednu hodinu po výpadku.
+
+00:02:57.063 --> 00:02:58.743
+To je cílová doba obnovy.
+
+00:02:59.143 --> 00:03:04.223
+RTO je Recovery Time Objective a od
+výpadku ji měříme dopředu.
+
+00:03:04.690 --> 00:03:06.810
+V deset se úložiště rozběhlo.
+
+00:03:06.850 --> 00:03:11.080
+Tým ještě kontroluje rozpočet a doplňuje
+změny, které v kopii chybějí.
+
+00:03:11.090 --> 00:03:12.290
+Trvá to půl hodiny.
+
+00:03:12.530 --> 00:03:16.760
+Work Recovery Time, zkráceně WRT, je
+doba návratu k
+
+00:03:16.770 --> 00:03:18.800
+práci po technické obnově.
+
+00:03:18.810 --> 00:03:23.200
+Firma snese výpadek nejvýš dvě hodiny,
+od devíti do jedenácti.
+
+00:03:23.210 --> 00:03:28.290
+Tento limit se jmenuje Maximum Tolerable
+Downtime, zkráceně MTD.
+
+00:03:28.370 --> 00:03:29.850
+Tady se do něj vejdeme.
+
+00:03:29.890 --> 00:03:34.370
+Technická obnova a navazující práce
+dohromady zabraly hodinu a půl.
+
+00:03:34.563 --> 00:03:38.553
+Kdyby vypadla celá budova, odpovědná
+osoba by obnovila soubor
+
+00:03:38.563 --> 00:03:40.163
+z kopie mimo lokalitu.
+
+00:03:40.403 --> 00:03:44.193
+Převzetí provozu náhradním prostředím se
+říká failover.
+
+00:03:44.203 --> 00:03:46.763
+Řízený návrat se jmenuje failback.
+
+00:03:46.803 --> 00:03:49.123
+Obě části se dají vyzkoušet dopředu.
+
+00:03:49.523 --> 00:03:54.043
+Firma si může službu zálohování nebo
+obnovy sjednat u poskytovatele.
+
+00:03:54.163 --> 00:03:58.723
+Vždy potřebuje vědět, kdo hlídá stáří
+kopií a kdo zkouší obnovu.
+
+00:03:59.043 --> 00:04:02.873
+Náš tým nakonec rozpočet skutečně
+otevřel a v půl jedenácté
+
+00:04:02.883 --> 00:04:04.243
+s ním zase pracoval.
