@@ -1,0 +1,334 @@
+WEBVTT
+
+00:00:00.130 --> 00:00:02.810
+Zákazník právě otevírá firemní web.
+
+00:00:02.850 --> 00:00:07.090
+Ve stejné chvíli účetní hledá v interním
+programu nezaplacenou fakturu.
+
+00:00:07.250 --> 00:00:10.410
+Obě aplikace běží na jediném fyzickém
+serveru.
+
+00:00:10.530 --> 00:00:13.180
+Jak zařídit, aby si navzájem
+nepřekážely?
+
+00:00:13.440 --> 00:00:17.280
+Jedna možnost je udělat uvnitř serveru
+dva virtuální počítače.
+
+00:00:17.600 --> 00:00:20.720
+Web běží v jednom, účetnictví ve druhém.
+
+00:00:20.880 --> 00:00:24.080
+Každý se spustí se svým vlastním
+operačním systémem.
+
+00:00:24.560 --> 00:00:27.590
+Takovému počítači říkáme virtuální
+stroj,
+
+00:00:27.600 --> 00:00:31.480
+anglicky virtual machine, zkráceně VM.
+
+00:00:31.680 --> 00:00:35.400
+Oba stroje potřebují skutečnou paměť a
+výpočetní výkon.
+
+00:00:35.440 --> 00:00:36.820
+Kdo jim je rozdělí?
+
+00:00:37.190 --> 00:00:39.510
+Na fyzickém serveru to dělá hypervizor.
+
+00:00:39.750 --> 00:00:43.670
+Vytváří virtuální stroje, zprostředkuje
+jim přístup k hardwaru
+
+00:00:43.830 --> 00:00:45.750
+a přiděluje jim prostředky.
+
+00:00:45.910 --> 00:00:49.490
+Web tak může být v jednom systému a
+účetnictví v jiném.
+
+00:00:49.810 --> 00:00:53.170
+Hypervizor prvního typu běží přímo nad
+hardwarem.
+
+00:00:53.250 --> 00:00:55.490
+Tomuto typu říkáme nativní.
+
+00:00:55.650 --> 00:01:00.390
+Když se oba virtuální stroje rozběhnou,
+prostředky jim rozděluje tatáž vrstva.
+
+00:01:00.670 --> 00:01:05.070
+Představte si teď notebook, na kterém už
+běží běžný operační systém.
+
+00:01:05.230 --> 00:01:08.420
+Když virtualizační program spustíte až v
+něm, je to
+
+00:01:08.430 --> 00:01:11.230
+hypervizor druhého typu, tedy hostovaný.
+
+00:01:11.870 --> 00:01:15.750
+V obou případech se virtuální stroje
+dělí o skutečný hardware.
+
+00:01:15.870 --> 00:01:20.190
+Pokud fyzický server selže, obě služby
+na něm mohou přestat fungovat.
+
+00:01:20.397 --> 00:01:25.957
+Firemní web má být dostupný zákazníkům,
+účetnictví jen oprávněným lidem.
+
+00:01:26.077 --> 00:01:30.387
+Podívejme se, co se stane, když se
+webový stroj pokusí poslat síťovou
+
+00:01:30.397 --> 00:01:32.197
+zprávu účetnímu stroji.
+
+00:01:32.237 --> 00:01:36.827
+Pokud jsou oba připojené ke stejnému
+virtuálnímu přepínači, zpráva může
+
+00:01:36.837 --> 00:01:38.707
+zůstat uvnitř serveru.
+
+00:01:38.717 --> 00:01:41.397
+Firewall na kabelu ven ji ani neuvidí.
+
+00:01:41.437 --> 00:01:45.947
+Proto oddělíme i virtuální síť a
+povolíme jen potřebná spojení.
+
+00:01:45.957 --> 00:01:50.717
+Virtuální firewall může v tomto příkladu
+cestu z webu do účetnictví zablokovat.
+
+00:01:51.037 --> 00:01:54.077
+Správa hypervizoru je společná oběma
+strojům.
+
+00:01:54.317 --> 00:01:57.317
+Přístup k ní patří jen oprávněným
+správcům.
+
+00:01:57.357 --> 00:02:02.187
+Aktualizujeme hypervizor i systémy
+uvnitř strojů a chráníme jejich obrazy,
+
+00:02:02.197 --> 00:02:03.867
+konfiguraci i data.
+
+00:02:04.223 --> 00:02:06.863
+Teď fyzický server přestal fungovat.
+
+00:02:06.943 --> 00:02:09.623
+Účetní potřebuje znovu otevřít fakturu.
+
+00:02:09.663 --> 00:02:12.663
+Nestačí, že nastartujeme virtuální
+počítač.
+
+00:02:12.703 --> 00:02:17.423
+Účetní program ještě potřebuje síť a
+databázi, v níž je faktura uložená.
+
+00:02:17.663 --> 00:02:22.943
+Připravíme náhradní server, úložiště i
+virtuální síť s potřebnými pravidly.
+
+00:02:23.023 --> 00:02:28.533
+Ze zálohy dostupné mimo původní server
+obnovíme nejdřív databázi a teprve potom
+
+00:02:28.543 --> 00:02:30.223
+službu, která z ní čte.
+
+00:02:30.303 --> 00:02:33.943
+Nakonec se přihlásíme a fakturu zkusíme
+načíst.
+
+00:02:33.983 --> 00:02:37.303
+Teprve tím ověříme, že obnovená služba
+funguje.
+
+00:02:37.343 --> 00:02:40.303
+Tento postup patří do plánu obnovy po
+havárii.
+
+00:02:40.463 --> 00:02:44.703
+Anglicky disaster recovery, zkráceně DR.
+
+00:02:44.863 --> 00:02:48.063
+Snapshot je snímek stavu v určitém
+okamžiku.
+
+00:02:48.143 --> 00:02:51.573
+Může pomoct při návratu zpět, ale když
+je jen na ztraceném
+
+00:02:51.583 --> 00:02:54.383
+úložišti, k obnově ho nepoužijeme.
+
+00:02:54.597 --> 00:02:57.477
+U webu teď chceme přidat další běžící
+kopie.
+
+00:02:57.717 --> 00:03:02.107
+Pokud mohou používat stejné jádro
+operačního systému, nepotřebujeme pro
+
+00:03:02.117 --> 00:03:05.437
+každou kopii rozjíždět celý virtuální
+počítač.
+
+00:03:05.637 --> 00:03:09.267
+Jádro je část operačního systému, která
+zprostředkuje přístup
+
+00:03:09.277 --> 00:03:11.557
+třeba k paměti nebo souborům.
+
+00:03:11.717 --> 00:03:15.677
+U virtuálních strojů má každý hostovaný
+systém vlastní jádro.
+
+00:03:15.717 --> 00:03:19.397
+Kontejnery na jednom hostiteli používají
+jeho společné jádro.
+
+00:03:19.557 --> 00:03:22.797
+Kontejner oddělí aplikaci a její
+prostředí.
+
+00:03:22.917 --> 00:03:25.557
+Společné jádro ale musí správce chránit.
+
+00:03:25.717 --> 00:03:29.627
+Proto kontejnery spouštíme jen s
+oprávněními, která potřebují, a
+
+00:03:29.637 --> 00:03:31.557
+používáme prověřené obrazy.
+
+00:03:32.023 --> 00:03:35.303
+Představte si, že správce připravuje
+novou verzi webu.
+
+00:03:35.543 --> 00:03:38.813
+Potřebuje vědět, které soubory a
+knihovny zabalit.
+
+00:03:38.823 --> 00:03:43.503
+Návod, podle kterého se balík sestaví,
+se v Dockeru jmenuje Dockerfile.
+
+00:03:43.623 --> 00:03:45.423
+Výsledný balík je obraz.
+
+00:03:45.463 --> 00:03:49.343
+Uložíme ho třeba do registru, odkud ho
+může stáhnout další server.
+
+00:03:49.383 --> 00:03:53.263
+Až když z obrazu web spustíme, vznikne
+běžící kontejner.
+
+00:03:53.383 --> 00:03:56.183
+Z jednoho obrazu můžeme spustit dvě
+kopie.
+
+00:03:56.263 --> 00:03:59.223
+Obraz obsahuje soubory potřebné ke
+spuštění webu.
+
+00:03:59.463 --> 00:04:04.423
+Faktury ale ukládáme do úložiště, které
+přežije výměnu běžícího kontejneru.
+
+00:04:04.663 --> 00:04:08.983
+V praxi se k němu dá připojit například
+svazek, anglicky volume.
+
+00:04:09.197 --> 00:04:11.277
+Správce chce dvě kopie webu.
+
+00:04:11.517 --> 00:04:15.037
+Na více serverech by musel ručně hlídat,
+na kterém co běží.
+
+00:04:15.357 --> 00:04:17.477
+Kubernetes to umí koordinovat.
+
+00:04:17.517 --> 00:04:20.637
+Této automatické správě říkáme
+orchestrace.
+
+00:04:20.957 --> 00:04:23.197
+Skupina strojů tvoří cluster.
+
+00:04:23.277 --> 00:04:27.437
+Konkrétní server, na kterém běží
+aplikace, je pracovní uzel.
+
+00:04:27.597 --> 00:04:32.627
+Kubernetes nasazuje pod, což je jednotka
+s jedním nebo více kontejnery, které
+
+00:04:32.637 --> 00:04:34.117
+mají běžet pohromadě.
+
+00:04:34.237 --> 00:04:36.267
+Jedna kopie webu teď končí.
+
+00:04:36.277 --> 00:04:40.277
+Řídicí část zjistí, že ze dvou zadaných
+běží jen jedna.
+
+00:04:40.397 --> 00:04:44.237
+Pokud má volné prostředky, může
+naplánovat náhradní pod.
+
+00:04:44.397 --> 00:04:47.707
+Na pracovním uzlu se o jeho běh stará
+kubelet.
+
+00:04:47.717 --> 00:04:50.957
+Údaje o stavu clusteru drží úložiště
+etcd.
+
+00:04:51.423 --> 00:04:55.063
+Zákazník znovu otevře web a účetní načte
+fakturu.
+
+00:04:55.183 --> 00:04:57.343
+Každá služba má svoje prostředí.
+
+00:04:57.583 --> 00:05:02.303
+U virtuálních strojů je součástí tohoto
+prostředí vlastní operační systém.
+
+00:05:02.783 --> 00:05:06.903
+U kontejnerů si aplikace na stejném
+hostiteli dělí jedno jádro.
+
+00:05:07.023 --> 00:05:10.653
+Dostupnost obou služeb závisí i na tom,
+co sdílejí.
+
+00:05:10.663 --> 00:05:13.863
+U faktury jsme ověřili cestu k obnovené
+databázi.
+
+00:05:13.903 --> 00:05:18.783
+U webu jsme sledovali, jestli po výpadku
+znovu běží požadovaný počet kopií.

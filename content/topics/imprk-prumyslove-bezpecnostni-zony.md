@@ -11,6 +11,8 @@ updated: 2026-12-12
 
 Výrobní linka potřebuje předávat údaje o výrobě do podnikových aplikací. Neznamená to však, že každý kancelářský počítač potřebuje přímý přístup k řídicím automatům. Rozdělení sítě do zón pomáhá určit, která zařízení spolu musí komunikovat, a tuto komunikaci řídit.
 
+![[imprk-prumyslove-bezpecnostni-zony.mp4|Výukové video · 3 min 43 s]]
+
 ## Kde vést hranice zón
 
 **Bezpečnostní zóna** je skupina aktiv s podobnými bezpečnostními požadavky a riziky. Aktivem může být zařízení, program i data. Zóna má fyzickou nebo logickou hranici, na níž se kontroluje komunikace s jinými zónami. Vhodné rozdělení vychází z funkce a důsledků výpadku či neoprávněné změny, nikoli jen z organizačního schématu podniku.

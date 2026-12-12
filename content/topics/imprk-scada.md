@@ -11,6 +11,8 @@ updated: 2026-12-12
 
 Provozovatel vodárenské sítě potřebuje vidět stav čerpadel, hladiny a poruchy i na vzdálených místech. Nemusí přitom sedět u každého stroje: místní řídicí jednotky sbírají údaje a přes komunikační síť je poskytují dohledovému systému. Ten je představí obsluze a podle oprávnění umožní poslat povel zpět.
 
+![[imprk-scada.mp4|Výukové video · 3 min]]
+
 ## Účel a funkce SCADA
 
 **SCADA** znamená *Supervisory Control and Data Acquisition*, česky dohledové řízení a sběr dat. Systém shromažďuje údaje o procesu, zobrazuje je operátorům, upozorňuje na události a umožňuje nadřazené ovládání. Ukládá také historii pro analýzu, plánování a zpětné objasnění průběhu poruchy.

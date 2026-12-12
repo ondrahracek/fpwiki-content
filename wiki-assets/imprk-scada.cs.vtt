@@ -1,0 +1,182 @@
+WEBVTT
+
+00:00:00.130 --> 00:00:02.930
+Čerpací stanice je daleko od dispečinku.
+
+00:00:03.170 --> 00:00:07.410
+Operátor potřebuje vidět, jestli
+čerpadlo běží a jak se mění odběr.
+
+00:00:07.730 --> 00:00:09.690
+U stroje je místní automat.
+
+00:00:09.730 --> 00:00:13.490
+Do dispečinku posílá měření, která tam
+potřebují lidé.
+
+00:00:13.650 --> 00:00:18.600
+Dohledové řízení a sběr dat se anglicky
+řekne Supervisory Control and Data
+
+00:00:18.610 --> 00:00:21.010
+Acquisition, zkráceně SCADA.
+
+00:00:21.330 --> 00:00:26.360
+Systém sbírá a zobrazuje stav, hlásí
+události, uchovává historii a
+
+00:00:26.370 --> 00:00:28.210
+zprostředkuje dovolené pokyny.
+
+00:00:28.610 --> 00:00:31.970
+Rychlá místní regulace může zůstat přímo
+u čerpadla.
+
+00:00:32.050 --> 00:00:35.810
+Při ztrátě spojení dispečer přestane
+vidět čerstvé údaje.
+
+00:00:36.130 --> 00:00:41.170
+Co udělá místní automat, musí být pro
+daný proces předem navrženo a ověřeno.
+
+00:00:41.623 --> 00:00:43.503
+Snímač změří veličinu.
+
+00:00:43.543 --> 00:00:47.863
+Místní jednotka ji přečte a přes síť ji
+poskytne serveru SCADA.
+
+00:00:47.943 --> 00:00:53.413
+Na obrazovce pro obsluhu, Human–Machine
+Interface neboli HMI, vidí dispečer
+
+00:00:53.423 --> 00:00:55.063
+hodnotu a její čas.
+
+00:00:55.463 --> 00:00:57.823
+Dovolený povel jde opačným směrem.
+
+00:00:57.863 --> 00:01:02.463
+Od operátora přes obrazovku a server k
+místnímu řízení a čerpadlu.
+
+00:01:02.583 --> 00:01:07.703
+Programovatelný automat PLC u čerpadla
+vykonává místní logiku.
+
+00:01:07.783 --> 00:01:12.680
+Vzdálená jednotka RTU sbírá data na
+odloučeném stanovišti a může tam
+
+00:01:12.690 --> 00:01:14.223
+předávat i pokyny.
+
+00:01:14.343 --> 00:01:17.983
+Historian je úložiště časových řad a
+událostí.
+
+00:01:18.023 --> 00:01:21.423
+Díky němu se můžeme vrátit k okamžiku
+před alarmem.
+
+00:01:21.543 --> 00:01:24.743
+Projektant nejprve připraví vazby a
+obrazovky.
+
+00:01:24.823 --> 00:01:29.383
+Běžící projekt pak hodnoty zobrazuje a
+vyhodnocuje stanovené podmínky.
+
+00:01:29.597 --> 00:01:32.237
+Měřidlo dodává příkon v průběhu směny.
+
+00:01:32.477 --> 00:01:34.197
+Dole na grafu je čas.
+
+00:01:34.317 --> 00:01:37.757
+Vodorovná varovná mez ukazuje, kdy
+chceme upozornění.
+
+00:01:38.077 --> 00:01:42.157
+Když k ní naměřená hodnota vystoupá,
+SCADA vyhlásí alarm.
+
+00:01:42.237 --> 00:01:44.877
+Operátor se podívá, které stroje běží.
+
+00:01:45.197 --> 00:01:49.037
+Pokud to proces dovolí, může odložit
+spuštění dalšího.
+
+00:01:49.197 --> 00:01:51.717
+Pak na nových měřeních ověří účinek.
+
+00:01:51.837 --> 00:01:54.957
+Na grafu po zásahu příkon klesne pod
+varovnou mez.
+
+00:01:55.423 --> 00:01:57.503
+Přenosový kabel dopraví data.
+
+00:01:57.583 --> 00:02:01.303
+Protokol určí tvar zprávy a význam
+jednotlivých údajů.
+
+00:02:01.423 --> 00:02:04.863
+Komunikační ovladač musí danému zařízení
+rozumět.
+
+00:02:04.943 --> 00:02:10.053
+OPC, Open Platform Communications,
+nabízí rozhraní, kterým můžeme
+
+00:02:10.063 --> 00:02:12.383
+průmyslová data zpřístupnit klientům.
+
+00:02:12.783 --> 00:02:17.893
+Když chceme povolit čtení měření a
+zvlášť posoudit zápis, může pomoci Deep
+
+00:02:17.903 --> 00:02:21.413
+Packet Inspection, hloubková kontrola
+paketů.
+
+00:02:21.423 --> 00:02:26.613
+Pokud zařízení umí daný protokol a obsah
+je čitelný, dokáže rozpoznat i příkaz
+
+00:02:26.623 --> 00:02:28.463
+nebo funkci uvnitř zprávy.
+
+00:02:28.663 --> 00:02:31.543
+Porucha jediného serveru může odstavit
+dohled.
+
+00:02:31.783 --> 00:02:35.413
+Záložní server i druhá síťová trasa
+pomáhají, pokud
+
+00:02:35.423 --> 00:02:37.383
+je nevyřadí společné napájení.
+
+00:02:37.783 --> 00:02:42.013
+Při zkoušce ověříme čas převzetí i to,
+že místní automat
+
+00:02:42.023 --> 00:02:44.583
+reaguje bezpečně při ztrátě spojení.
+
+00:02:44.743 --> 00:02:46.503
+Vrátíme se k čerpací stanici.
+
+00:02:46.823 --> 00:02:52.053
+Dispečer nejprve viděl nový údaj, potom
+dostal alarm a nakonec na dalších
+
+00:02:52.063 --> 00:02:54.533
+měřeních ověřil účinek zásahu.
+
+00:02:54.543 --> 00:02:59.463
+Právě cesta od stavu stroje k ověřenému
+výsledku dává dohledu smysl.

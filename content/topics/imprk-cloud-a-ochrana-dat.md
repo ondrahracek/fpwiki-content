@@ -11,6 +11,8 @@ updated: 2026-12-12
 
 Firma si pronajme aplikaci pro sdílení dokumentů. Servery provozuje poskytovatel, ale firma stále rozhoduje, kdo smí dokumenty číst a upravovat. Cloud poskytuje výpočetní prostředky jako služby; rozdělení odpovědnosti závisí na konkrétní službě.
 
+![[imprk-cloud-a-ochrana-dat.mp4|Výukové video · 3 min 37 s]]
+
 ## Modely cloudových služeb
 
 U cloudu je užitečné rozlišit, **co** poskytovatel dodává a **komu** je prostředí určeno. Model služby určuje hranici správy:

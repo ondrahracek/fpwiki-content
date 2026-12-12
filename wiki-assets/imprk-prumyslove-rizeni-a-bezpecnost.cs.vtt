@@ -1,0 +1,230 @@
+WEBVTT
+
+00:00:00.130 --> 00:00:02.040
+V nádrži klesá hladina.
+
+00:00:02.050 --> 00:00:04.360
+Snímač údaj pošle automatu.
+
+00:00:04.370 --> 00:00:09.610
+Automat podle programu upraví přítok a
+ventil změní, kolik vody do nádrže teče.
+
+00:00:09.730 --> 00:00:12.530
+Nové měření ukáže, co zásah způsobil.
+
+00:00:12.610 --> 00:00:17.450
+Právě tuto vodu a přítok sleduje a
+ovlivňuje průmyslový řídicí systém.
+
+00:00:17.490 --> 00:00:21.010
+Industrial Control System, zkráceně ICS.
+
+00:00:21.250 --> 00:00:23.890
+Patří do provozních technologií,
+anglicky
+
+00:00:24.050 --> 00:00:26.970
+Operational Technology neboli OT.
+
+00:00:27.010 --> 00:00:31.210
+Ty zahrnují i další stroje a zařízení
+spojená s fyzickým procesem.
+
+00:00:31.250 --> 00:00:36.570
+Programovatelnému automatu říkáme PLC,
+Programmable Logic Controller.
+
+00:00:36.610 --> 00:00:42.330
+Vzdálená jednotka RTU předává údaje a
+povely mezi stanovištěm a dispečinkem.
+
+00:00:42.370 --> 00:00:45.810
+Inteligentní zařízení IED může samo
+plnit
+
+00:00:45.850 --> 00:00:49.130
+specializovanou úlohu, například
+elektrickou ochranu.
+
+00:00:49.590 --> 00:00:51.790
+Operátor nemusí stát u nádrže.
+
+00:00:51.830 --> 00:00:56.860
+Na rozhraní člověk–stroj, Human–Machine
+Interface neboli HMI,
+
+00:00:56.870 --> 00:00:59.540
+vidí hladinu a dovolené ovládání.
+
+00:00:59.550 --> 00:01:04.580
+SCADA sbírá stav, upozorňuje na alarmy a
+předává potřebné povely.
+
+00:01:04.590 --> 00:01:08.300
+Úložiště zvané historian uchovává
+hodnoty v čase.
+
+00:01:08.310 --> 00:01:13.180
+Podnikové informační a komunikační
+technologie, tedy ICT, řeší třeba
+
+00:01:13.190 --> 00:01:15.030
+objednávky a plánování.
+
+00:01:15.190 --> 00:01:17.700
+Z nádrže mohou dostat přehled pro
+výrobu.
+
+00:01:17.710 --> 00:01:20.790
+Místní automat se dál stará o fyzický
+přítok.
+
+00:01:20.997 --> 00:01:24.597
+Když se objednávka načte později, člověk
+chvíli čeká.
+
+00:01:24.917 --> 00:01:28.837
+U povelu k ventilu může zpoždění změnit
+skutečný stav hladiny.
+
+00:01:28.997 --> 00:01:31.867
+Reálný čas znamená, že reakce musí
+přijít do
+
+00:01:31.877 --> 00:01:34.077
+lhůty, kterou potřebuje proces.
+
+00:01:34.197 --> 00:01:37.717
+Důvěrnost chrání údaje před neoprávněným
+čtením.
+
+00:01:37.797 --> 00:01:40.677
+Integrita chrání správnost měření a
+povelu.
+
+00:01:40.917 --> 00:01:45.717
+Dostupnost znamená, že měření a řízení
+máme tehdy, když je potřebujeme.
+
+00:01:45.957 --> 00:01:48.837
+Anglické zkratce CIA odpovídají
+
+00:01:48.917 --> 00:01:52.277
+Confidentiality, Integrity a
+Availability.
+
+00:01:52.517 --> 00:01:56.917
+U nádrže má často velkou váhu dostupnost
+řízení a integrita povelu.
+
+00:01:57.077 --> 00:02:00.677
+Proto se v průmyslu někdy uvádí pořadí
+AIC.
+
+00:02:00.757 --> 00:02:02.437
+Prioritu určuje dopad.
+
+00:02:02.757 --> 00:02:06.437
+Safety řeší, jak předejít ohrožení lidí
+a zařízení.
+
+00:02:06.517 --> 00:02:10.197
+Security řeší ochranu řízení před
+neoprávněným zásahem.
+
+00:02:10.657 --> 00:02:13.777
+Hrozba je možná příčina, třeba chyba
+údržby.
+
+00:02:14.017 --> 00:02:17.047
+Zranitelnost je slabina, například
+nedostatečně
+
+00:02:17.057 --> 00:02:18.737
+chráněný přístup k automatu.
+
+00:02:18.977 --> 00:02:22.047
+Riziko hodnotí, jak může kombinace
+dopadnout a
+
+00:02:22.057 --> 00:02:23.937
+jak je událost pravděpodobná.
+
+00:02:24.017 --> 00:02:25.977
+Vrstvy obrany se doplňují.
+
+00:02:26.017 --> 00:02:30.127
+Rozvaděč je fyzicky chráněný, síť je
+oddělená a oprávnění
+
+00:02:30.137 --> 00:02:31.857
+k povelům jsou omezená.
+
+00:02:31.937 --> 00:02:36.097
+Při změně nejprve plánujeme, potom ji
+provedeme, ověříme
+
+00:02:36.177 --> 00:02:37.857
+a podle výsledku upravíme.
+
+00:02:38.097 --> 00:02:43.217
+To je cyklus Plan, Do, Check, Act neboli
+PDCA.
+
+00:02:43.430 --> 00:02:47.910
+Při nákupu ochranného zařízení se ptáme,
+co přesně někdo hodnotil.
+
+00:02:47.990 --> 00:02:51.670
+Common Criteria jsou rámcem hodnocení
+bezpečnosti produktů.
+
+00:02:51.910 --> 00:02:55.310
+Target of Evaluation označuje předmět
+hodnocení.
+
+00:02:55.350 --> 00:02:59.110
+Security Target stanoví bezpečnostní cíl
+daného produktu.
+
+00:02:59.270 --> 00:03:02.910
+Protection Profile popisuje požadavky
+pro třídu produktů.
+
+00:03:02.950 --> 00:03:06.230
+Funkční požadavky říkají, co má produkt
+umět.
+
+00:03:06.310 --> 00:03:10.340
+Požadavky na záruku určují, jak se to
+dokládá a ověřuje.
+
+00:03:10.350 --> 00:03:13.350
+Úroveň EAL popisuje rozsah hodnocení.
+
+00:03:13.510 --> 00:03:17.020
+Pro rozhodnutí čteme také hodnocené
+funkce, verzi a
+
+00:03:17.030 --> 00:03:19.910
+konfiguraci, ve které hodnocení
+proběhlo.
+
+00:03:20.390 --> 00:03:24.660
+Pokud řízení vypadne, obsluha po
+obnovení regulátoru ověří skutečnou
+
+00:03:24.670 --> 00:03:27.630
+hladinu, ventil i navazující čerpadlo.
+
+00:03:27.670 --> 00:03:32.550
+Teprve podle stavu celé sestavy a
+bezpečného pořadí může obnovit výrobu.
+
+00:03:32.630 --> 00:03:34.630
+Na začátku šlo o jeden povel.
+
+00:03:34.870 --> 00:03:38.470
+Nakonec ověřujeme jeho skutečný účinek
+na vodu v nádrži.

@@ -11,6 +11,8 @@ updated: 2026-12-12
 
 Na jednom fyzickém serveru může běžet účetní aplikace i samostatný web. Virtualizace pro ně vytváří oddělené virtuální počítače; kontejnery oddělují aplikace při sdílení jádra operačního systému. Obě možnosti vytvářejí společné vrstvy, které potřebují ochranu.
 
+![[imprk-virtualizace-a-kontejnery.mp4|Výukové video · 5 min 20 s]]
+
 ![[imprk-virtualizace-a-kontejnery.png|Virtuální stroje s vlastními systémy a kontejnery se sdíleným jádrem]]
 
 ## Co dělá hypervizor
@@ -36,7 +38,7 @@ Ochrana pokrývá také hostitele, správu a jednotlivé stroje:
 
 - aktualizovat hypervizor, správu i operační systémy a aplikace uvnitř VM; sledovat zranitelnosti a plánovat jejich nápravu;
 - přístup ke správě oddělit od běžného provozu, omezit jej na oprávněné osoby a přidělit jen potřebná práva;
-- chránit obrazy, konfigurace a snapshoty před neoprávněnou změnou či čtením a prověřit aktualizace před opětovným spuštěním dlouho nepoužívaného stroje;
+- chránit obrazy virtuálních strojů, konfigurace a snapshoty před neoprávněnou změnou či čtením a prověřit aktualizace před opětovným spuštěním dlouho nepoužívaného stroje;
 - zálohovat data i konfiguraci a zkoušet obnovu každé důležité služby. Snapshot zachycuje stav stroje v určitém okamžiku, ale sám o sobě nemusí být nezávislou zálohou.
 
 VM spolu sdílejí výkon, paměť a úložiště. Současné náročné operace proto mohou zpomalit další služby. Při přesunu VM je třeba chránit i jeho data a ověřit, že cílové prostředí odpovídá požadované úrovni důvěry.
@@ -59,13 +61,13 @@ Sdílené jádro je zároveň společnou bezpečnostní hranicí. Izolace kontej
 
 Docker je platforma pro sestavení, distribuci a spuštění kontejnerů. Je užitečné rozlišovat:
 
-1. **Dockerfile** popisuje sestavení obrazu.
-2. **Obraz** je připravená šablona aplikace a jejích závislostí; lze ji uložit do registru, tedy úložiště obrazů, odkud se stahují před spuštěním.
-3. **Kontejner** je instance vytvořená z obrazu, kterou lze spustit.
+1. **Dockerfile** obsahuje pokyny k sestavení.
+2. **Image (kontejnerový obraz)** je výsledek sestavení. Obsahuje soubory aplikace, její závislosti a výchozí nastavení pro spuštění. Image lze uložit do registru a odtud ji stáhnout.
+3. **Kontejner** je instance vytvořená z image. Z jedné image můžeš vytvořit a spustit několik samostatných kontejnerů.
 
 Přenositelnost závisí na operačním systému, konfiguraci a okolních službách. Pro bezpečný provoz je třeba:
 
-- udržovat obrazy a kontrolovat jejich původ a zranitelnosti;
+- udržovat image a kontrolovat jejich původ a zranitelnosti;
 - omezovat oprávnění kontejnerů a chránit přístup k registru i správě;
 - pro data, která mají přežít životnost kontejneru, zajistit spravované úložiště, například připojený svazek (*volume*).
 
@@ -78,8 +80,9 @@ Pokud aplikaci tvoří mnoho kontejnerů na více strojích, ruční spouštěn�
 - Řídicí část plánuje a koordinuje stav; **kubelet** na pracovním uzlu zajišťuje běh podů. Úložiště **etcd** uchovává údaje o stavu clusteru.
 - Svazek umožňuje předat aplikaci úložiště oddělené od samotného procesu kontejneru.
 
-Orchestrace pomáhá škálovat počet replik a obnovovat provoz, avšak sama nezaručuje dostupnost dat ani bezpečnost. Řídicí rozhraní, uzly, obrazy, síťová komunikace i uložený stav potřebují ochranu a omezená oprávnění. **CaaS** (*Containers as a Service*, kontejnery jako služba) nabízí kontejnerovou platformu jako službu; rozdělení provozu a ochrany mezi zákazníka a poskytovatele závisí na konkrétní službě.
+Orchestrace pomáhá škálovat počet replik a obnovovat provoz, avšak sama nezaručuje dostupnost dat ani bezpečnost. Řídicí rozhraní, uzly, image, síťová komunikace i uložený stav potřebují ochranu a omezená oprávnění. **CaaS** (*Containers as a Service*, kontejnery jako služba) nabízí kontejnerovou platformu jako službu; rozdělení provozu a ochrany mezi zákazníka a poskytovatele závisí na konkrétní službě.
 
 ## Reference
 
 - [NIST SP 800-125B — ochrana virtuálních strojů v síti](https://csrc.nist.gov/pubs/sp/800/125/b/final)
+- [Docker Docs — image a kontejnery](https://docs.docker.com/learn/content/what-is-a-container/)

@@ -1,0 +1,164 @@
+WEBVTT
+
+00:00:00.130 --> 00:00:04.170
+Skladník načítá kód u regálu a odchází k
+další uličce.
+
+00:00:04.210 --> 00:00:07.210
+Terminál má dál odesílat údaje do
+aplikace.
+
+00:00:07.250 --> 00:00:09.987
+Kabelem bychom ho připoutali ke stolu,
+proto se
+
+00:00:09.997 --> 00:00:12.570
+připojí bezdrátově přes přístupový bod.
+
+00:00:12.610 --> 00:00:16.050
+Anglicky Access Point, zkráceně AP.
+
+00:00:16.130 --> 00:00:20.250
+V další uličce už terminál lépe slyší
+druhý přístupový bod.
+
+00:00:20.370 --> 00:00:23.490
+Přechodu mezi přístupovými body říkáme
+roaming.
+
+00:00:23.730 --> 00:00:27.240
+Návrh musí počítat s pohybem terminálu a
+s tím, jak
+
+00:00:27.250 --> 00:00:29.170
+rychle potřebujeme spojení předat.
+
+00:00:29.623 --> 00:00:34.600
+V hale signál zakrývají kovové regály,
+stroje a pohybující se náklad.
+
+00:00:34.610 --> 00:00:38.306
+Přístupové body rozmístíme podle míst,
+kudy lidé pracují.
+
+00:00:38.316 --> 00:00:42.093
+Pak řešíme, kolik zařízení bude vysílat
+současně a jestli
+
+00:00:42.103 --> 00:00:44.333
+budou mít dost přenosového času.
+
+00:00:44.343 --> 00:00:46.853
+Blízké přístupové body se mohou rušit.
+
+00:00:46.863 --> 00:00:50.333
+Pomáhá vhodná volba kanálů a vysílacího
+výkonu.
+
+00:00:50.343 --> 00:00:53.773
+Test děláme za běžného provozu, se
+zaplněnými regály a
+
+00:00:53.783 --> 00:00:55.333
+s terminálem v pohybu.
+
+00:00:55.343 --> 00:01:00.023
+Když zlobí aplikace, ověříme také
+kabelovou síť za přístupovým bodem.
+
+00:01:00.230 --> 00:01:06.110
+Název bezdrátové sítě je identifikátor
+SSID, Service Set Identifier.
+
+00:01:06.150 --> 00:01:08.630
+Jeho skrytí neřeší ověření terminálu.
+
+00:01:08.790 --> 00:01:11.700
+K ochraně přenosu a přístupu používáme
+odpovídající
+
+00:01:11.710 --> 00:01:15.670
+zabezpečení, například WPA2 nebo WPA3.
+
+00:01:15.830 --> 00:01:18.630
+Zkratka znamená Wi-Fi Protected Access.
+
+00:01:18.870 --> 00:01:22.310
+Při podnikovém ověřování osm set dva
+tečka jedna iks
+
+00:01:22.470 --> 00:01:24.990
+se terminál ohlásí přístupovému bodu.
+
+00:01:25.030 --> 00:01:27.500
+Ten zprostředkuje ověření vůči serveru.
+
+00:01:27.510 --> 00:01:30.990
+Po povolení terminál dostane přístup
+podle pravidel firmy.
+
+00:01:31.030 --> 00:01:34.550
+Na klientovi také ověříme identitu
+ověřovacího serveru.
+
+00:01:35.023 --> 00:01:39.613
+V jedné uličce terminál signál hlásí,
+přenos ale často opakuje.
+
+00:01:39.623 --> 00:01:42.533
+Přijímač totiž potřebuje rozeznat
+užitečný signál od
+
+00:01:42.543 --> 00:01:44.453
+šumu a dalších vysílačů.
+
+00:01:44.463 --> 00:01:47.453
+Nejde tedy jen o sílu toho, co chceme
+přijmout.
+
+00:01:47.463 --> 00:01:49.933
+Clear Space používá selektivní filtr.
+
+00:01:49.943 --> 00:01:54.053
+Na obrázku zeslábnou nežádoucí signály
+mimo propouštěné pásmo.
+
+00:01:54.063 --> 00:01:57.973
+Pokud rušení leží ve stejném kanálu jako
+užitečný signál, takový
+
+00:01:57.983 --> 00:01:59.933
+filtr je obecně nerozliší.
+
+00:01:59.943 --> 00:02:02.623
+Po změně návrhu výsledek znovu změříme.
+
+00:02:02.830 --> 00:02:06.030
+U pevného pracoviště lze využít světelný
+přenos.
+
+00:02:06.270 --> 00:02:10.510
+LiFi, Light Fidelity, posílá data v
+modulovaném světle.
+
+00:02:10.910 --> 00:02:15.630
+Stropní jednotka je připojená k síti, na
+druhé straně je optický přijímač.
+
+00:02:15.950 --> 00:02:19.870
+Překážky, odrazy a poloha přijímače
+ovlivňují spojení.
+
+00:02:20.270 --> 00:02:23.660
+Ve skladu nakonec sledujeme, zda se
+skutečný kód z uličky
+
+00:02:23.670 --> 00:02:25.350
+dostane až do aplikace.
+
+00:02:25.470 --> 00:02:30.540
+Terminál se spojí s dalším přístupovým
+bodem, síť ověří zařízení a skladový
+
+00:02:30.550 --> 00:02:32.350
+záznam dorazí na server.

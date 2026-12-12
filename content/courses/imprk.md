@@ -14,6 +14,8 @@ updated: 2026-12-12
 
 Výrobní linka čte senzory, řídí stroje a posílá informace lidem, kteří o provozu rozhodují. Kapitoly ukazují, co musí zůstat funkční při poruše, jak oddělit jednotlivé části sítě a jak ochránit údaje od snímače až po zálohu.
 
+Za úvodem každé kapitoly si můžeš rozbalit výukové video s českými titulky.
+
 ## Průmyslové řízení a síť
 
 [[imprk-prumyslove-rizeni-a-bezpecnost|Průmyslové řízení a význam zkratek]] · [[imprk-prumyslovy-ethernet|Průmyslový Ethernet]]
@@ -50,6 +52,7 @@ Výrobní linka čte senzory, řídí stroje a posílá informace lidem, kteří
 - [[imprk-virtualizace-a-kontejnery#co-dělá-hypervizor|Úloha hypervizoru ve virtualizaci]]
 - [[imprk-virtualizace-a-kontejnery#ochrana-hypervizoru-strojů-a-správy|Ochrana hypervizoru, virtuálních strojů a správy]]
 - [[imprk-virtualizace-a-kontejnery#obnova-virtuálního-prostředí-po-havárii|Obnova virtuálních strojů, sítě a služby]]
+- [[imprk-virtualizace-a-kontejnery#kontejnery-a-docker|Jak spolu souvisí Dockerfile, image a kontejner]]
 - [[imprk-uloziste-zalohy-a-obnova|Úložná síť SAN, zálohy a obnova dat]]
 - [[imprk-cloud-a-ochrana-dat#ochrana-cloudového-prostředí-a-sdílená-odpovědnost|Kdo za co odpovídá při zabezpečení cloudu]]
 - [[imprk-cloud-a-ochrana-dat#bezpečnostní-pravidla-služby|Bezpečnostní pravidla pronajatého úložiště]]

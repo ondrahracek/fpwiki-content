@@ -11,6 +11,8 @@ updated: 2026-12-12
 
 Pohyblivý terminál ve skladu nelze snadno připojit pevným kabelem. Bezdrátová síť umožní jeho pohyb, ale sdílí přenosové prostředí s dalšími zařízeními. Návrh proto musí vedle pokrytí řešit kapacitu, rušení, bezpečnost a požadavky provozu.
 
+![[imprk-prumyslove-bezdratove-site.mp4|Výukové video · 2 min 33 s]]
+
 ## Návrh a ochrana průmyslové Wi‑Fi
 
 Wi‑Fi je rodina technologií bezdrátových místních sítí založená na IEEE 802.11. **IEEE** (*Institute of Electrical and Electronics Engineers*) je odborná organizace pro elektrotechniku a elektroniku.

@@ -72,4 +72,4 @@ V [[iosak|Operační a systémové analýze]] si na konkrétních příkladech v
 
 Z [[imprk|rozcestníku ImprK]] vedou odkazy na odpovědi k průmyslovému řízení, SCADA, odolnosti sítí, datovým centrům, cloudové bezpečnosti a IoT. Kapitoly pokračují postupy obnovy, řízením přístupu a riziky umělé inteligence.
 
-Kapitoly vysvětlují anglické názvy zkratek tam, kde se používají. Na obrázcích můžeš sledovat třeba [[imprk-prumyslovy-ethernet|kabel od rozvaděče k automatizačnímu ostrůvku]] nebo [[imprk-scada|měření od čidla k obsluze]].
+Kapitoly vysvětlují anglické názvy zkratek a pojmy z dokumentace, například [[imprk-virtualizace-a-kontejnery#kontejnery-a-docker|image v Dockeru]]. Na obrázcích můžeš sledovat třeba [[imprk-prumyslovy-ethernet|kabel od rozvaděče k automatizačnímu ostrůvku]] nebo [[imprk-scada|měření od čidla k obsluze]]. Ke každé kapitole patří výukové video s českými titulky.

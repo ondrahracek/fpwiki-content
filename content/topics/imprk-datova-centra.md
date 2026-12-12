@@ -11,6 +11,8 @@ updated: 2026-12-12
 
 Server může fungovat, a přesto být služba nedostupná: stačí výpadek chlazení nebo jediné síťové trasy. Datové centrum proto kromě serverů, úložišť a sítí zajišťuje také napájení, chlazení, připojení a ochranu.
 
+![[imprk-datova-centra.mp4|Výukové video · 5 min 26 s]]
+
 ## Tři vrstvy infrastruktury
 
 Pro pochopení provozu centra lze rozlišit tři vzájemně navazující infrastruktury:

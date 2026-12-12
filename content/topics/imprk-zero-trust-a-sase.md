@@ -13,6 +13,8 @@ Servisní technik se přihlásí z notebooku a potřebuje otevřít jednu aplika
 
 **SASE** (*Secure Access Service Edge*) spojuje síťové a bezpečnostní služby, často z cloudu. Pomáhá uplatnit pravidla přístupu i mimo podnikovou síť, třeba z domova nebo z pobočky.
 
+![[imprk-zero-trust-a-sase.mp4|Výukové video · 2 min 29 s]]
+
 ## Princip nulové důvěry
 
 Zero Trust neznamená, že se nikomu nikdy nesmí důvěřovat. Znamená, že důvěra není automaticky odvozena jen z umístění v síti nebo z toho, že zařízení patří podniku. Každý požadavek na prostředek se posuzuje podle politiky; přístup je omezený a v průběhu relace se může přehodnotit.

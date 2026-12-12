@@ -1,0 +1,219 @@
+WEBVTT
+
+00:00:00.130 --> 00:00:02.730
+Kamera na lince vyfotí kovový díl.
+
+00:00:02.770 --> 00:00:04.610
+Na snímku je světlé místo.
+
+00:00:04.930 --> 00:00:07.810
+Kontrolní systém má upozornit na možnou
+vadu.
+
+00:00:08.210 --> 00:00:11.330
+Jenže podobně může vypadat i odlesk
+lampy.
+
+00:00:11.490 --> 00:00:16.160
+Umělá inteligence, Artificial
+Intelligence, zahrnuje systémy, které ze
+
+00:00:16.170 --> 00:00:19.480
+vstupu vytvářejí výsledek pro určitý
+účel.
+
+00:00:19.490 --> 00:00:22.520
+Jeden systém rozhoduje podle zapsaných
+pravidel.
+
+00:00:22.530 --> 00:00:27.200
+Strojové učení, Machine Learning, hledá
+užitečné vzory v datech.
+
+00:00:27.210 --> 00:00:31.250
+Hluboké učení používá neuronové sítě s
+více vrstvami.
+
+00:00:31.723 --> 00:00:36.393
+Při učení s učitelem modelu ukážeme
+snímky se známým výsledkem.
+
+00:00:36.403 --> 00:00:41.003
+Obsluha u každého snímku uvedla, jestli
+na kusu skutečně byla vada.
+
+00:00:41.043 --> 00:00:44.700
+Model pak může zkusit odhadnout výsledek
+z dalších snímků.
+
+00:00:44.710 --> 00:00:48.843
+Při učení bez učitele nejsou požadované
+výsledky označené.
+
+00:00:48.883 --> 00:00:52.073
+Model může například najít skupiny
+podobných měření.
+
+00:00:52.083 --> 00:00:56.513
+Při posilovaném učení vybírá činnosti a
+z odměn se učí, které
+
+00:00:56.523 --> 00:00:58.633
+volby v daném prostředí fungují.
+
+00:00:58.643 --> 00:01:01.113
+Trénovací snímky slouží k učení.
+
+00:01:01.123 --> 00:01:04.713
+Funkci potom ověříme na oddělených
+testovacích snímcích,
+
+00:01:04.723 --> 00:01:06.763
+které model při učení nedostal.
+
+00:01:07.003 --> 00:01:11.723
+Tím zjistíme, jak si poradí s dosud
+neviděnými díly za podmínek testu.
+
+00:01:11.930 --> 00:01:15.330
+Ve vstupní vrstvě síť dostane údaje o
+snímku.
+
+00:01:15.370 --> 00:01:20.730
+Ve skrytých vrstvách počítá další znaky
+a z výstupní vrstvy získáme odhad.
+
+00:01:20.810 --> 00:01:24.490
+Váhy určují, jak výrazně vstupy přispějí
+k výpočtu.
+
+00:01:24.570 --> 00:01:26.890
+Bias je posun výchozí hodnoty.
+
+00:01:27.050 --> 00:01:29.890
+Aktivační funkce určuje výstup neuronu.
+
+00:01:29.930 --> 00:01:35.410
+Při trénování vyčíslí ztrátová funkce
+rozdíl mezi odhadem a známým výsledkem.
+
+00:01:35.450 --> 00:01:39.090
+Zpětné šíření chyby spočítá vliv
+parametrů na ztrátu.
+
+00:01:39.130 --> 00:01:42.160
+Podle toho je upraví optimalizační
+algoritmus.
+
+00:01:42.170 --> 00:01:45.530
+Hotový model pak parametry použije na
+novém snímku.
+
+00:01:45.990 --> 00:01:48.110
+Náš model hodnotí snímek.
+
+00:01:48.150 --> 00:01:53.270
+Generativní model naopak může vytvořit
+nový snímek nebo napsat popis kontroly.
+
+00:01:53.350 --> 00:01:57.950
+Velký jazykový model, Large Language
+Model, se učí vzory v jazyce.
+
+00:01:57.990 --> 00:02:01.020
+Při tvorbě textu může předvídat další
+části.
+
+00:02:01.030 --> 00:02:05.310
+Plynule napsaný popis nemusí odpovídat
+tomu, co se skutečně stalo.
+
+00:02:05.350 --> 00:02:10.140
+Pokud popis vytváří externí služba,
+firma ověří, kdo má přístup k vloženým
+
+00:02:10.150 --> 00:02:12.350
+snímkům a jak se uchovávají.
+
+00:02:12.390 --> 00:02:15.340
+U aplikace s nástroji omezíme oprávnění.
+
+00:02:15.350 --> 00:02:20.380
+Obsah přineseného souboru nenecháme
+rozhodovat o akcích a důležitý zásah
+
+00:02:20.390 --> 00:02:22.070
+musí potvrdit člověk.
+
+00:02:22.263 --> 00:02:25.213
+Po výměně lamp mohou nové odlesky
+vypadat jinak
+
+00:02:25.223 --> 00:02:27.183
+než na trénovacích snímcích.
+
+00:02:27.223 --> 00:02:31.143
+Model může zdravý díl odmítnout nebo
+naopak přehlédnout vadu.
+
+00:02:31.383 --> 00:02:35.693
+Proto zkoušíme různé podmínky, měříme
+oba typy chyb a sledujeme
+
+00:02:35.703 --> 00:02:37.263
+výkon i po nasazení.
+
+00:02:37.303 --> 00:02:40.623
+Riziko řešíme už při zadání účelu a
+výběru dat.
+
+00:02:40.663 --> 00:02:44.733
+Při testování hledáme chyby, v provozu
+sledujeme změny a
+
+00:02:44.743 --> 00:02:46.903
+odpovědná osoba může zasáhnout.
+
+00:02:47.223 --> 00:02:52.493
+Rámec amerického institutu NIST pomáhá
+spojit správu, pochopení kontextu,
+
+00:02:52.503 --> 00:02:54.343
+měření a opatření.
+
+00:02:54.823 --> 00:02:59.663
+Evropský akt o umělé inteligenci používá
+přístup podle rizika a účelu.
+
+00:02:59.703 --> 00:03:04.253
+Určitá použití zakazuje, u vysoce
+rizikových systémů stanoví přísnější
+
+00:03:04.263 --> 00:03:09.383
+požadavky a u vybraných interakcí nebo
+obsahu vyžaduje transparentnost.
+
+00:03:09.623 --> 00:03:14.493
+Povinnosti se liší také podle role
+poskytovatele a toho, kdo systém nasadí.
+
+00:03:14.503 --> 00:03:17.383
+Na naší lince model označil světlé
+místo.
+
+00:03:17.463 --> 00:03:20.063
+Obsluha ověřila, že povrch je hladký.
+
+00:03:20.103 --> 00:03:23.543
+Když změnila úhel světla, světlé místo
+se posunulo.
+
+00:03:23.863 --> 00:03:24.903
+Byl to odlesk.
+
+00:03:25.143 --> 00:03:28.293
+Právě takové případy pak pomohou ověřit,
+jak model
+
+00:03:28.303 --> 00:03:30.183
+funguje v reálných podmínkách.

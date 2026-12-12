@@ -1,0 +1,218 @@
+WEBVTT
+
+00:00:00.130 --> 00:00:04.050
+Personalistka nahraje do pronajaté
+aplikace tabulku zaměstnanců.
+
+00:00:04.370 --> 00:00:06.450
+Projít ji má jen její kolegyně.
+
+00:00:06.850 --> 00:00:09.640
+Aplikaci provozuje dodavatel, ale právě
+firma
+
+00:00:09.650 --> 00:00:12.770
+rozhoduje, kterému člověku dokument
+zpřístupní.
+
+00:00:13.090 --> 00:00:15.650
+Tomu říkáme sdílená odpovědnost.
+
+00:00:16.050 --> 00:00:20.210
+Poskytovatel chrání své datové centrum a
+provozuje objednanou službu.
+
+00:00:20.610 --> 00:00:23.930
+Firma spravuje uživatele a jejich
+oprávnění.
+
+00:00:24.290 --> 00:00:29.090
+Jak se rozdělení změní, když místo
+hotové aplikace pronajmeme jen server?
+
+00:00:29.557 --> 00:00:33.317
+Pronajatý virtuální server je
+infrastruktura jako služba.
+
+00:00:33.397 --> 00:00:37.237
+Infrastructure as a Service, zkráceně
+IaaS.
+
+00:00:37.797 --> 00:00:41.467
+Poskytovatel dodá server, síť a
+úložiště.
+
+00:00:41.477 --> 00:00:45.877
+Firma si sama spravuje operační systém,
+aplikaci a data.
+
+00:00:46.197 --> 00:00:50.107
+Pokud dostaneme i připravené prostředí,
+ve kterém můžeme spustit vlastní
+
+00:00:50.117 --> 00:00:52.837
+aplikaci, jde o platformu jako službu.
+
+00:00:53.077 --> 00:00:56.757
+Platform as a Service, zkráceně PaaS.
+
+00:00:57.477 --> 00:01:00.877
+Aplikaci pořád vytváříme nebo nasazujeme
+my.
+
+00:01:01.157 --> 00:01:04.117
+V našem příkladu máme hotovou aplikaci
+na dokumenty.
+
+00:01:04.437 --> 00:01:06.117
+To je software jako služba.
+
+00:01:06.357 --> 00:01:09.557
+Software as a Service, zkráceně SaaS.
+
+00:01:10.037 --> 00:01:12.077
+Poskytovatel ji provozuje.
+
+00:01:12.277 --> 00:01:15.317
+Kdo smí vidět tabulku, pořád nastavuje
+firma.
+
+00:01:15.530 --> 00:01:19.770
+Ve veřejném cloudu používá nabídku
+poskytovatele víc zákazníků.
+
+00:01:20.010 --> 00:01:23.410
+Jejich prostředky a data musí zůstat
+oddělené.
+
+00:01:23.610 --> 00:01:26.290
+Soukromý cloud slouží jedné organizaci.
+
+00:01:26.330 --> 00:01:30.130
+Komunitní sdílí organizace se společnými
+požadavky.
+
+00:01:30.250 --> 00:01:34.360
+Pokud firma propojí třeba vlastní
+soukromý cloud s veřejným prostředím,
+
+00:01:34.370 --> 00:01:36.690
+vzniká hybridní uspořádání.
+
+00:01:36.890 --> 00:01:39.890
+Pronájem může zjednodušit změnu
+kapacity.
+
+00:01:40.010 --> 00:01:43.480
+Pořád potřebujeme funkční připojení a
+pravidla pro případ,
+
+00:01:43.490 --> 00:01:45.410
+že chceme službu opustit.
+
+00:01:45.890 --> 00:01:50.610
+Při nahrávání šifrujeme spojení a
+ověřujeme, ke komu jsme připojení.
+
+00:01:51.170 --> 00:01:55.450
+U uloženého dokumentu řešíme také
+šifrování a správu klíčů.
+
+00:01:55.570 --> 00:01:59.360
+Když někdo dostane právo tabulku číst
+přímo v aplikaci, samotné
+
+00:01:59.370 --> 00:02:01.850
+šifrování mu v otevření nezabrání.
+
+00:02:01.970 --> 00:02:06.650
+Personalistka proto nastaví přístup jen
+kolegyni, která tabulku potřebuje.
+
+00:02:06.930 --> 00:02:11.480
+Správce chrání účty vícefaktorovým
+ověřením a po odchodu zaměstnance
+
+00:02:11.490 --> 00:02:12.770
+odebere jeho práva.
+
+00:02:13.410 --> 00:02:17.610
+Záznam událostí pomáhá zjistit, kdo s
+dokumentem pracoval.
+
+00:02:17.810 --> 00:02:22.760
+Pokud aplikace hlídá sdílení citlivých
+údajů podle pravidel, říkáme tomu Data
+
+00:02:22.770 --> 00:02:25.570
+Loss Prevention, zkráceně DLP.
+
+00:02:25.890 --> 00:02:30.290
+Může například upozornit na odesílání
+tabulky mimo schválenou skupinu.
+
+00:02:30.497 --> 00:02:34.447
+Firma se musí řídit bezpečnostní
+politikou dodavatele, třeba jeho
+
+00:02:34.457 --> 00:02:37.297
+požadavkem na vícefaktorové ověření
+správců.
+
+00:02:37.697 --> 00:02:42.367
+ISO dvacet sedm nula sedmnáct popisuje
+opatření pro cloudové služby.
+
+00:02:42.377 --> 00:02:47.127
+ISO dvacet sedm nula osmnáct se týká
+ochrany osobně identifikovatelných údajů
+
+00:02:47.137 --> 00:02:49.577
+u zpracovatelů ve veřejném cloudu.
+
+00:02:49.697 --> 00:02:55.287
+V dohodě o úrovni služby, Service Level
+Agreement neboli SLA, se řeší třeba
+
+00:02:55.297 --> 00:02:57.057
+dostupnost a podpora.
+
+00:02:57.217 --> 00:03:02.657
+Ve smluvních podmínkách firma ověří také
+umístění dat a kopií, hlášení incidentu
+
+00:03:02.897 --> 00:03:06.137
+a jak dokumenty dostane zpět při
+ukončení služby.
+
+00:03:06.590 --> 00:03:09.390
+Před nasazením si firma zkusí dvě věci.
+
+00:03:09.550 --> 00:03:13.540
+Nechá oprávněnou kolegyni tabulku
+otevřít a ověří, že ji
+
+00:03:13.550 --> 00:03:15.390
+jiný účet otevřít nemůže.
+
+00:03:15.950 --> 00:03:20.780
+Pak obnoví jednu zkušební verzi, aby
+bylo jasné, kdo obnovu provede a jestli
+
+00:03:20.790 --> 00:03:22.550
+má použitelnou kopii.
+
+00:03:22.750 --> 00:03:26.060
+Tabulku nakonec otevřela správná
+kolegyně a firma umí
+
+00:03:26.070 --> 00:03:27.910
+vrátit její starší verzi.
+
+00:03:28.030 --> 00:03:31.270
+Poskytovatel zajišťuje běh pronajaté
+aplikace.
+
+00:03:31.390 --> 00:03:36.510
+Firma pořád ví, kdo může číst její data
+a kdo jí pomůže, když o ně přijde.

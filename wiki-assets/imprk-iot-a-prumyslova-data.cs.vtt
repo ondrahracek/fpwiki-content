@@ -1,0 +1,192 @@
+WEBVTT
+
+00:00:00.130 --> 00:00:02.770
+Během směny se motor postupně zahřívá.
+
+00:00:03.090 --> 00:00:07.800
+Údržbář sleduje teplotu v aplikaci, i
+když zrovna nestojí u stroje.
+
+00:00:07.810 --> 00:00:10.530
+Čidlo a další zařízení si předávají
+data.
+
+00:00:10.850 --> 00:00:15.490
+Tomu se říká internet věcí, anglicky
+Internet of Things.
+
+00:00:15.570 --> 00:00:18.970
+V průmyslu mluvíme o průmyslovém
+internetu věcí.
+
+00:00:19.090 --> 00:00:23.170
+V síti věcí čidlo změří teplotu, brána
+sesbírá jeho zprávy
+
+00:00:23.330 --> 00:00:25.800
+a komunikační kanál je doručí.
+
+00:00:25.810 --> 00:00:28.250
+Externí služba může záznam uložit.
+
+00:00:28.370 --> 00:00:32.560
+Rozhodovací prvek pak porovná údaj s
+pravidlem a upozorní obsluhu,
+
+00:00:32.570 --> 00:00:34.610
+když už je potřeba zasáhnout.
+
+00:00:35.090 --> 00:00:37.090
+První oblastí je hardware.
+
+00:00:37.170 --> 00:00:42.290
+Už při návrhu vybereme umístění a skříň,
+aby se čidlo nedalo snadno poškodit.
+
+00:00:42.450 --> 00:00:44.570
+Druhá je samotné zařízení.
+
+00:00:44.690 --> 00:00:49.890
+Víme, ke kterému motoru patří, kdo ho
+spravuje a jak ověříme jeho totožnost.
+
+00:00:50.050 --> 00:00:51.730
+Třetí je software.
+
+00:00:51.810 --> 00:00:56.610
+U čidla se staráme například o firmware,
+tedy program uložený přímo v zařízení.
+
+00:00:57.090 --> 00:01:01.490
+Sledujeme podporu a potřebnou
+aktualizaci nejdřív zkoušíme bezpečně.
+
+00:01:02.050 --> 00:01:05.400
+Čidlo, které už nepotřebuje výroba ani
+ochranná funkce,
+
+00:01:05.410 --> 00:01:07.650
+vypneme nebo odpojíme od sítě.
+
+00:01:07.863 --> 00:01:09.943
+Čtvrtou oblastí je aplikace.
+
+00:01:10.023 --> 00:01:12.343
+Operátor smí měření číst.
+
+00:01:12.583 --> 00:01:15.383
+Změnu pravidla provedou jen oprávnění
+lidé.
+
+00:01:15.623 --> 00:01:17.303
+Pátá je cloud.
+
+00:01:17.383 --> 00:01:20.733
+Pokud tam aplikace běží, musíme vědět,
+kdo spravuje
+
+00:01:20.743 --> 00:01:24.103
+účty, konfiguraci a bezpečnostní
+události.
+
+00:01:24.183 --> 00:01:25.943
+Šestou oblastí jsou data.
+
+00:01:26.183 --> 00:01:30.423
+Chráníme přístup, klíče, dobu uchování a
+možnost obnovy.
+
+00:01:30.583 --> 00:01:35.853
+Při přenosu oddělíme síť čidel, omezíme
+spojení a podle možností ověřujeme
+
+00:01:35.863 --> 00:01:37.773
+protistranu a šifrujeme.
+
+00:01:37.783 --> 00:01:41.823
+Potřebujeme správnou teplotu ze
+správného motoru a včas.
+
+00:01:42.290 --> 00:01:46.610
+U údaje potřebujeme také vědět, z
+kterého motoru je a kdy vznikl.
+
+00:01:46.850 --> 00:01:48.170
+To jsou metadata.
+
+00:01:48.210 --> 00:01:52.280
+Když přidáme stovky čidel a různé druhy
+záznamů, může být dat
+
+00:01:52.290 --> 00:01:54.050
+mnoho a přicházet rychle.
+
+00:01:54.210 --> 00:01:57.610
+Běžné postupy pak na velká data
+přestávají stačit.
+
+00:01:57.650 --> 00:01:58.650
+Co se stalo?
+
+00:01:58.690 --> 00:02:00.610
+Během směny teplota stoupla.
+
+00:02:00.770 --> 00:02:02.930
+To popíše deskriptivní analytika.
+
+00:02:03.170 --> 00:02:07.090
+Prediktivní analytika odhadne, jak může
+teplota pokračovat.
+
+00:02:07.250 --> 00:02:12.450
+Preskriptivní analytika porovná možné
+akce, třeba vhodný čas kontroly motoru.
+
+00:02:12.663 --> 00:02:16.423
+Výrobce a odběratel mohou chtít
+společnou historii kontrol.
+
+00:02:16.743 --> 00:02:21.263
+Blockchain je sdílená kniha, která
+zapisuje přijaté položky do bloků.
+
+00:02:21.383 --> 00:02:25.423
+Každý nový blok obsahuje kryptografický
+otisk předchozího.
+
+00:02:25.543 --> 00:02:30.823
+Když někdo změní starší obsah, změní se
+otisk a návaznost přestane sedět.
+
+00:02:30.903 --> 00:02:35.303
+Konsensus je postup, kterým účastníci
+přijímají společný stav knihy.
+
+00:02:35.623 --> 00:02:38.663
+Odolnost závisí na pravidlech a provozu
+sítě.
+
+00:02:38.903 --> 00:02:41.943
+Navazující otisky pomohou odhalit změnu
+v knize.
+
+00:02:42.263 --> 00:02:44.983
+Chybně změřenou teplotu ale neopraví.
+
+00:02:45.457 --> 00:02:50.167
+Údržbář nakonec prověří, ze kterého
+motoru teplota přišla a jestli vzestup
+
+00:02:50.177 --> 00:02:52.177
+potvrzují čerstvá měření.
+
+00:02:52.337 --> 00:02:54.777
+Díky tomu může naplánovat kontrolu.
+
+00:02:54.897 --> 00:02:59.207
+Stejná cesta od čidla po rozhodnutí
+ukazuje, proč je potřeba chránit
+
+00:02:59.217 --> 00:03:02.417
+zařízení, jeho spojení i data v
+aplikaci.

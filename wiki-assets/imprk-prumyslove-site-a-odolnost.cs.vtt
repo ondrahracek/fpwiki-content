@@ -1,0 +1,209 @@
+WEBVTT
+
+00:00:00.130 --> 00:00:02.210
+Ve výrobní hale vypadne spoj.
+
+00:00:02.450 --> 00:00:06.130
+Stroje jsou v pořádku, ale dispečink
+nevidí jejich stav.
+
+00:00:06.370 --> 00:00:09.450
+Náhradní kabel může pomoci při přerušení
+trasy.
+
+00:00:09.490 --> 00:00:12.290
+Druhý přepínač může převzít funkci
+zařízení.
+
+00:00:12.450 --> 00:00:15.490
+Dva napájecí zdroje řeší zase ztrátu
+napájení.
+
+00:00:15.730 --> 00:00:18.290
+To jsou tři různé druhy redundance.
+
+00:00:18.370 --> 00:00:23.050
+Dva přepínače ale mohou přestat fungovat
+společně, jestliže mají jeden zdroj.
+
+00:00:23.090 --> 00:00:26.720
+Součást, jejíž porucha vyřadí celou
+sledovanou funkci, se
+
+00:00:26.730 --> 00:00:29.010
+jmenuje jediný bod selhání.
+
+00:00:29.170 --> 00:00:33.490
+Anglicky Single Point of Failure,
+zkráceně SPOF.
+
+00:00:33.957 --> 00:00:37.907
+V běžném kruhu získáme náhradní cestu
+kolem přerušeného spoje,
+
+00:00:37.917 --> 00:00:39.877
+pokud je síť správně nastavená.
+
+00:00:40.117 --> 00:00:43.677
+Teď připojíme výrobní kruh k páteřnímu
+dvěma kabely.
+
+00:00:43.717 --> 00:00:47.277
+Na výrobní straně ale oba končí u
+stejného přepínače.
+
+00:00:47.317 --> 00:00:50.277
+Když vypadne, hala ztratí spojení s
+páteří.
+
+00:00:50.517 --> 00:00:53.947
+Když každý spoj končí v jiném přepínači
+v obou kruzích,
+
+00:00:53.957 --> 00:00:56.547
+stejná porucha přeruší horní spoj.
+
+00:00:56.557 --> 00:01:00.907
+Správně navržená síť má dolní trasu,
+která může provoz převzít.
+
+00:01:00.917 --> 00:01:02.917
+Přepnutí je potřeba vyzkoušet.
+
+00:01:03.130 --> 00:01:06.730
+Některé mechanismy nejprve obnovují
+použitelnou topologii.
+
+00:01:06.970 --> 00:01:08.970
+Jiné posílají kopie předem.
+
+00:01:09.210 --> 00:01:15.040
+High-availability Seamless Redundancy,
+zkráceně HSR, rozesílá dva rámce
+
+00:01:15.050 --> 00:01:16.570
+opačnými směry v kruhu.
+
+00:01:16.810 --> 00:01:22.850
+Parallel Redundancy Protocol, zkráceně
+PRP, používá dvě samostatné sítě.
+
+00:01:22.970 --> 00:01:27.810
+V obou případech příjemce použije první
+doručenou kopii a další zahodí.
+
+00:01:28.010 --> 00:01:32.640
+U pokryté poruchy nemusí čekat na
+přepnutí, ale přenos po zbývající cestě
+
+00:01:32.650 --> 00:01:34.250
+stále nějakou dobu trvá.
+
+00:01:34.723 --> 00:01:37.203
+Záloha má fungovat i v napájení.
+
+00:01:37.283 --> 00:01:40.483
+Představme si datový sál, který
+potřebuje dva megawatty.
+
+00:01:40.963 --> 00:01:44.713
+Velká UPS, nepřerušitelný zdroj, je v
+tomto příkladu
+
+00:01:44.723 --> 00:01:46.483
+složená z výkonových modulů.
+
+00:01:46.963 --> 00:01:50.593
+Každý je jedna jednotka schopná dodat
+jeden megawatt.
+
+00:01:50.603 --> 00:01:53.083
+Dvě jednotky tedy pokryjí celý odběr.
+
+00:01:53.123 --> 00:01:54.163
+To je naše N.
+
+00:01:54.803 --> 00:01:59.233
+Když přidáme třetí modul do stejné
+sestavy, máme N plus jedna.
+
+00:01:59.243 --> 00:02:02.083
+Po ztrátě jednoho stále zbývají dva.
+
+00:02:02.403 --> 00:02:05.993
+Porucha společného přívodu téže sestavy
+nás ale může připravit
+
+00:02:06.003 --> 00:02:07.603
+o všechny moduly najednou.
+
+00:02:07.797 --> 00:02:10.357
+U dva N máme dvě oddělené větve.
+
+00:02:10.757 --> 00:02:13.557
+V každé jsou dva moduly po jednom
+megawattu.
+
+00:02:13.957 --> 00:02:17.307
+Pokud jedna větev celá vypadne, druhá v
+daném návrhu
+
+00:02:17.317 --> 00:02:19.397
+zvládne požadované dva megawatty.
+
+00:02:19.877 --> 00:02:23.547
+Když mají obě větve navíc po jednom
+rezervním modulu, jde o
+
+00:02:23.557 --> 00:02:25.907
+dvě sestavy N plus jedna.
+
+00:02:25.917 --> 00:02:29.157
+Při výpadku celé první větve a jednoho
+modulu v druhé
+
+00:02:29.397 --> 00:02:31.797
+stále zůstávají dva funkční moduly.
+
+00:02:32.197 --> 00:02:37.597
+Platí to, pokud zbývající větev opravdu
+zůstane nezávislá a provozuschopná.
+
+00:02:38.057 --> 00:02:41.657
+Četnost poruch a rychlost opravy
+ovlivňují dostupnost.
+
+00:02:41.977 --> 00:02:44.777
+MTBF je střední doba mezi poruchami.
+
+00:02:45.097 --> 00:02:50.487
+Pro jednoduchý model vezměme devadesát
+hodin provozu a MTTR, střední dobu
+
+00:02:50.497 --> 00:02:52.057
+opravy, deset hodin.
+
+00:02:52.537 --> 00:02:55.257
+Celý ilustrační cyklus má sto hodin.
+
+00:02:55.417 --> 00:02:58.367
+Součást běžela devadesát ze sta, takže
+její
+
+00:02:58.377 --> 00:03:01.217
+dostupnost vychází devadesát procent.
+
+00:03:01.417 --> 00:03:05.127
+U výrobního kruhu je nakonec podstatná
+celá služba.
+
+00:03:05.137 --> 00:03:10.537
+Při zkoušce ověříme, že náhradní cesta
+nese potřebný provoz, přepnutí je včasné
+
+00:03:10.697 --> 00:03:13.367
+a zálohu nevyřadí stejný zdroj.
+
+00:03:13.377 --> 00:03:17.257
+Teprve pak víme, jestli dispečink naši
+linku stále uvidí.
