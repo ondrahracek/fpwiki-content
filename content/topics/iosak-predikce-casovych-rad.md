@@ -5,12 +5,14 @@ type: topic
 tags: [iosak, predikce]
 sources: []
 created: 2026-12-06
-updated: 2026-12-08
+updated: 2026-12-10
 ---
 
 # Predikce časových řad
 
 Teplárna potřebuje ještě dnes rozhodnout, kolik tepla pošle zítra. Skutečný zítřejší odběr zatím nezná. Předpověď proto sestaví ze starších měření a až další den zkontroluje, o kolik se spletla.
+
+![[iosak-predikce-casovych-rad.mp4|Výukové video · 4 min 53 s]]
 
 ## Jak vzniká predikce
 
