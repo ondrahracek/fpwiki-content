@@ -8,7 +8,7 @@ semester: winter
 tags: [imprk, kyberneticka-bezpecnost, rizeni-rizik]
 sources: []
 created: 2026-12-11
-updated: 2026-12-13
+updated: 2026-12-14
 ---
 # Management průmyslových řešení (ImprK)
 
@@ -32,7 +32,7 @@ Za úvodem každé kapitoly si můžeš rozbalit výukové video s českými tit
 [[imprk-scada|SCADA a řízení]] · [[imprk-prumyslove-site-a-odolnost|Odolnost sítí]]
 
 - [[imprk-scada#účel-a-funkce-scada|Jak SCADA sbírá data a pomáhá řídit provoz]]
-- [[imprk-scada#od-koncového-zařízení-k-operátorovi|Cesta od čidla k operátorovi a zpět k zařízení]]
+- [[imprk-scada#od-koncového-zařízení-k-operátorovi|Cesta od čidla k operátorovi, role OPC serveru a cesta povelu]]
 - [[imprk-scada#jak-z-měření-vznikne-alarm|Od měření odběru k alarmu a zásahu obsluhy]]
 - [[imprk-scada#co-umí-hloubková-kontrola-paketů|Co firewall pozná z obsahu průmyslové zprávy]]
 - [[imprk-prumyslove-site-a-odolnost#redundance-topologie|Náhradní cesta při poruše spoje]]
