@@ -3,7 +3,7 @@ title: Přehled — Fakulta podnikatelská VUT v Brně
 type: overview
 tags: [fp-vut, prehled]
 created: 2026-04-10
-updated: 2026-12-13
+updated: 2026-12-14
 ---
 
 # Přehled — Fakulta podnikatelská VUT v Brně
@@ -70,4 +70,4 @@ V [[iosak|Operační a systémové analýze]] si na konkrétních příkladech v
 
 ## Management průmyslových řešení (ImprK)
 
-Z [[imprk|rozcestníku ImprK]] můžeš přejít k [[imprk-prumyslovy-ethernet|cestě kabelu z rozvaděče k automatizačnímu ostrůvku]], [[imprk-scada|měření od čidla k dispečerovi]] nebo [[imprk-uloziste-zalohy-a-obnova#cíle-a-plán-obnovy|plánu obnovy po výpadku]]. Každá kapitola má vlastní video s českými titulky.
+Z [[imprk|rozcestníku ImprK]] můžeš přejít k [[imprk-prumyslovy-ethernet|cestě kabelu z rozvaděče k automatizačnímu ostrůvku]], [[imprk-scada#od-koncového-zařízení-k-operátorovi|přenosu měření přes OPC do vizualizace]] nebo [[imprk-uloziste-zalohy-a-obnova#cíle-a-plán-obnovy|plánu obnovy po výpadku]]. Každá kapitola má vlastní video s českými titulky.

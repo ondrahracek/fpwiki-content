@@ -5,7 +5,7 @@ type: topic
 tags: [imprk, scada]
 sources: []
 created: 2026-12-11
-updated: 2026-12-13
+updated: 2026-12-14
 ---
 # SCADA a řízení průmyslových procesů
 
@@ -58,9 +58,14 @@ Jednotlivé role se doplňují:
 
 Konkrétní realizace se liší: funkce mohou být v jednom zařízení nebo rozdělené mezi několik serverů a klientů. Komunikace **M2M** (*Machine to Machine*, stroj–stroj) propojuje zařízení bez nutnosti ručního přepisu každé hodnoty. Například řídicí jednotka poskytne měření serveru; HMI pak představuje samostatné rozhraní pro člověka. Místní a vzdálené části mohou spojovat místní síť **LAN** (*Local Area Network*), rozlehlá síť **WAN** (*Wide Area Network*), optika nebo rádiový spoj podle podmínek provozu.
 
-Aby aplikace získala údaj z různých zařízení, může použít **OPC** (*Open Platform Communications*, otevřená platformová komunikace), rodinu specifikací pro výměnu průmyslových dat. Server OPC data zpřístupňuje klientům. Podle podporované specifikace a oprávnění může dovolit také zápis.
+**Server OPC** funguje jako překladač mezi řídicím systémem a vizualizací. Získá třeba hodnotu z automatu u čerpadla a zpřístupní ji přes společné rozhraní klientovi, který ji zobrazí dispečerovi. Podle specifikace a oprávnění může server umožnit i zápis.
 
-Při návrhu se ověřuje, kterou verzi rozhraní zařízení podporují a jaká oprávnění komunikace potřebuje.
+Původní název **OPC** je *OLE for Process Control*. **OLE** znamená *Object Linking and Embedding*. V novější terminologii se OPC rozepisuje jako *Open Platform Communications*.
+
+- **OPC DA** (*OPC Data Access*) patří ke specifikacím OPC Classic. Klientovi zpřístupňuje hodnoty z procesu spolu s časem měření a informací o kvalitě hodnoty.
+- **DCOM** (*Distributed Component Object Model*) je technologie Windows, kterou OPC Classic používá ke komunikaci mezi klientem a serverem po síti.
+
+**OPC UA** (*OPC Unified Architecture*) sjednocuje funkce původních specifikací v architektuře nezávislé na platformě.
 
 Od přípravy obrazovky k jejímu provozu mají jednotlivé součásti různé úlohy:
 
@@ -109,3 +114,8 @@ Kontrola má své hranice:
 
 - Šifrovaný obsah bez přístupu k dešifrování nelze přímo vyhodnotit.
 - Kontrola obsahu může zvýšit zpoždění. Pokud filtr nerozumí použitému protokolu, nedokáže podle jeho funkcí rozlišit měření a povely.
+
+## Reference
+
+- [OPC Foundation — OPC Classic, Data Access a DCOM](https://opcfoundation.org/about/opc-technologies/opc-classic/)
+- [OPC Connect — původní a novější rozpis názvu](https://opcconnect.opcfoundation.org/2014/12/opc-ua-makes-subsea-control-more-secure/)

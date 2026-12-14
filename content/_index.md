@@ -1,7 +1,7 @@
 ---
 title: "Index"
 type: index
-updated: '2026-12-13'
+updated: '2026-12-14'
 ---
 
 # Index — FP VUT Wiki
@@ -300,7 +300,7 @@ Každé téma obsahuje výukové video s českými titulky.
 - [[imprk-prumyslove-rizeni-a-bezpecnost|Průmyslové řízení a jeho bezpečnost]] — význam zkratek, obrana do hloubky a hodnocení produktů.
 - [[imprk-prumyslovy-ethernet|Průmyslový Ethernet a síťové prostředí]] — cesta kabelu k automatizačnímu ostrůvku, MICE a síťové vrstvy L1 až L3.
 - [[imprk-prumyslove-site-a-odolnost|Odolnost průmyslových sítí]] — redundance spojů, zařízení a napájení, dostupnost a MCN.
-- [[imprk-scada|SCADA a řízení průmyslových procesů]] — cesta měření, alarm a zásah obsluhy, řízení a DPI.
+- [[imprk-scada|SCADA a řízení průmyslových procesů]] — cesta měření, server OPC, alarm a zásah obsluhy, řízení a DPI.
 - [[imprk-datova-centra|Datová centra]] — tři infrastruktury, Tier, certifikace a provoz při výpadku napájení.
 - [[imprk-virtualizace-a-kontejnery|Virtualizace a kontejnery]] — hypervizor, ochrana a obnova virtuálního prostředí, Dockerfile, image a orchestrace.
 - [[imprk-uloziste-zalohy-a-obnova|Úložiště, zálohy a obnova]] — NAS a SAN, typy záloh, ověření obnovitelnosti a cíle RPO a RTO.
