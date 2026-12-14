@@ -5,7 +5,7 @@ type: topic
 tags: [imprk, digitalni-dvojce]
 sources: []
 created: 2026-12-11
-updated: 2026-12-12
+updated: 2026-12-13
 ---
 # Průmysl 4.0 a digitální výroba
 
@@ -21,7 +21,7 @@ Na dílu může být označení, podle kterého se dohledá jeho postup a proved
 - **MES** (*Manufacturing Execution System*) — systém řízení výroby. Co už linka provedla a které kusy ještě čekají?
 - **WMS** (*Warehouse Management System*) — systém řízení skladu. Kde je materiál a kolik ho zbývá?
 
-Identifikátor stačí k dohledání záznamu. Program a rozhodování mohou běžet ve stanici nebo v nadřazeném systému. Propojení funguje, když si účastníci rozumějí a údaje mají včas. Záleží i na tom, zda zařízení zvládnou rušení a namáhání ve skutečné hale.
+Identifikátor stačí k dohledání záznamu. O dalším kroku může rozhodnout přímo stanice nebo nadřazený systém.
 
 ## Tři principy na výrobní lince
 
@@ -32,8 +32,6 @@ Identifikátor stačí k dohledání záznamu. Program a rozhodování mohou bě
 | **Modularita** | Vyměníme kontrolní stanici jako samostatný modul. Musí pasovat mechanické, elektrické, komunikační i řídicí rozhraní. |
 | **Škálovatelnost** | Přidáme paralelní obráběcí stanici. Kapacita stoupne, pokud více kusů zvládne i dopravník a navazující kontrola. |
 | **Flexibilita** | Na stejné stanici změníme program nebo nastavení, aby zpracovala jiný tvar dílu. |
-
-Modulární stavba usnadňuje výměnu i rozšiřování. Každý princip odpovídá na jinou otázku. **Z čeho se linka skládá? Kolik zvládne? Čemu se může přizpůsobit?**
 
 ## Průmysl 5.0 a spolupráce s člověkem
 

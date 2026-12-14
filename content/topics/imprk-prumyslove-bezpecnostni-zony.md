@@ -5,7 +5,7 @@ type: topic
 tags: [imprk, firewall, ics]
 sources: []
 created: 2026-12-11
-updated: 2026-12-12
+updated: 2026-12-13
 ---
 # Průmyslové zóny a firewally
 
@@ -51,7 +51,7 @@ Měření z automatu má projít do výrobní aplikace. Povel ke změně nastave
 
 **Průmyslový aplikační firewall** může u podporovaných protokolů rozpoznat i konkrétní službu nebo funkci. **DPI** (*Deep Packet Inspection*, hloubková kontrola paketů) zkoumá dostupný obsah a kontext zprávy. Firewall může tento výsledek použít při rozhodování. Samotné povolení portu nemusí rozlišit čtení měření od změny nastavení. Protokolové pravidlo je může odlišit, pokud zařízení daný protokol i operace podporuje. Šifrovaný obsah bez příslušného přístupu číst nelze.
 
-Firewall může stát mezi IT a OT nebo před výrobní buňkou. Před nasazením ověříme podporu protokolů, zpoždění, propustnost, chování při poruše a dopad na řízení. Změny pravidel zavádíme řízeně a jejich činnost sledujeme. Firewall doplňuje zabezpečení zařízení a správu přístupů; nenahrazuje je.
+Firewall může stát mezi IT a OT nebo před výrobní buňkou. Při nasazení záleží na podpoře průmyslového protokolu, propustnosti a přidaném zpoždění. Pokud porucha firewallu přeruší spojení s buňkou, potřebujeme vědět, jak bude místní automat dál řídit stroj.
 
 ## Další ochranné funkce
 
@@ -82,7 +82,7 @@ Pokud přes stejnou hranici přidáme druhou diodu v opačném směru, otevřeme
 
 ![[imprk-datova-dioda.png|Jednosměrný tok provozních údajů z výroby do monitoringu]]
 
-Na rozdíl od firewallu dioda na svém jednosměrném spoji nepovoluje vybrané odpovědi v opačném směru. Běžné obousměrné protokoly proto mohou potřebovat zvláštní brány na obou stranách. Směr přenosu je nutné zvolit podle účelu a ostatní možné cesty mezi sítěmi samostatně chránit. Dioda také sama neposoudí nezávadnost dat, která v povoleném směru procházejí, a nezaručí bezpečnost celého systému.
+Běžný obousměrný protokol čeká na odpověď. Přes diodu se odpověď nedostane zpět, a proto mohou být na obou stranách potřeba brány, které spojení obslouží místně. Dioda vynucuje směr přenosu. O tom, zda je obsah dat bezpečný, rozhoduje samostatná kontrola obsahu.
 
 ## Související stránky
 

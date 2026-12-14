@@ -5,7 +5,7 @@ type: topic
 tags: [imprk, ethernet]
 sources: []
 created: 2026-12-11
-updated: 2026-12-12
+updated: 2026-12-13
 ---
 # Průmyslový Ethernet a síťové prostředí
 
@@ -47,8 +47,6 @@ Stroj posílá naměřenou hodnotu do dispečinku. Nejprve se informace musí fy
 - **Měděný kabel** přenáší elektrický signál. Podle prostředí je třeba řešit rušení, stínění a provedení celé trasy.
 - **Optické vlákno** vede světlo. Není samo citlivé na elektromagnetické rušení jako metalický spoj.
 
-Při volbě záleží také na vzdálenosti, instalaci a provedení zařízení.
-
 U stroje lze použít například robustní konektor M12 nebo chráněný ethernetový konektor běžně označovaný **RJ45**. Písmena **RJ** pocházejí z *Registered Jack*. Konektor musí odpovídat prostředí i protikusu; pouhý výběr odolného kabelu nezajistí odolnost celého spoje. Vedle vody a prachu se posuzuje ohyb, tah, vibrace, teplota a působení olejů či chemikálií. V rozvaděči a přímo u stroje mohou být potřeby rozdílné.
 
 **PoE** (*Power over Ethernet*, napájení po Ethernetu) umožňuje po vhodném ethernetovém kabelu kromě dat přivést také napájení kompatibilnímu zařízení. Dostupný výkon a způsob zapojení závisejí na použité variantě a konkrétních zařízeních. Mediakonvertor propojí například metalickou a optickou část trasy. Převodník sériové komunikace na **TCP/IP** (*Transmission Control Protocol / Internet Protocol*, protokoly pro přenos dat v IP sítích) naproti tomu řeší také odlišné komunikační rozhraní a kontext.
@@ -65,8 +63,6 @@ Průmyslový switch může být na liště v rozvaděči nebo ve zodolněném pr
 
 - **Řiditelný switch** dovoluje nastavení a dohled. Správce může sledovat porty, oddělit provoz do **VLAN** (*Virtual Local Area Network*, virtuální místní síť) a podle podpory nastavit redundantní spojení.
 - **Neřízený switch** nabízí jednodušší připojení bez těchto možností správy.
-
-Konkrétní funkce závisejí na zařízení a jeho nastavení.
 
 ## Síťová vrstva L3
 
@@ -89,8 +85,6 @@ Průmyslové protokoly určují, jak zařízení organizují a interpretují dat
 ## Dohled a dostupnost sítě
 
 Pokud dispečink přestane dostávat údaj ze stroje, dohled může upozornit na poruchu portu nebo změnu topologie. Řiditelná zařízení poskytují údaje pro mapu sítě a alarmy. Propojení dohledu s provozním systémem pomáhá spojit síťovou poruchu se ztrátou měření.
-
-Mapa sama neprokáže, že komunikace po výpadku pokračuje. Funkci náhradní cesty je potřeba vyzkoušet.
 
 Při návrhu se zvažují vhodné alternativní cesty, napájení i společné závislosti. Podrobněji je rozebírá [[imprk-prumyslove-site-a-odolnost|odolnost průmyslových sítí]]. Komunikační infrastruktura zároveň přivádí data k [[imprk-scada|systému pro dohled a sběr dat]].
 

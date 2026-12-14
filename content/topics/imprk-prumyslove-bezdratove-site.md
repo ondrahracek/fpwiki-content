@@ -5,7 +5,7 @@ type: topic
 tags: [imprk, wifi, lifi]
 sources: []
 created: 2026-12-11
-updated: 2026-12-12
+updated: 2026-12-13
 ---
 # Průmyslové bezdrátové sítě
 
@@ -57,7 +57,7 @@ Terminál může ukazovat pokrytí, ale přesto mít potíže s přenosem. Přij
 
 **Clear Space** označuje řešení pro omezení dopadu rádiového rušení. Selektivní filtr potlačuje nežádoucí signály mimo požadované pásmo přijímače. Za vhodných podmínek tím může zlepšit odstup užitečného signálu od šumu.
 
-Účinek závisí na frekvenci a povaze rušení i na přijímači. Filtr neodstraní všechno rušení; zvlášť nelze obecně předpokládat odstranění rušení ve stejném kanálu. Stále je potřeba měřit prostředí, navrhnout kanály a zabezpečit přístup.
+Rušení ve stejném kanálu může projít filtrem společně s užitečným signálem.
 
 ![[imprk-clear-space.png|Přístupový bod a okolní vysílač v hale. Srovnání spektra před a za filtrem ukazuje, že filtr zeslabuje rušení mimo propouštěné pásmo.]]
 
@@ -67,7 +67,7 @@ Terminál může ukazovat pokrytí, ale přesto mít potíže s přenosem. Přij
 
 ![[imprk-lifi-spoj.png|Síťový kabel vede do stropní jednotky. Žlutě vyznačený optický spoj pokračuje vzduchem k přijímači připojenému k notebooku.]]
 
-Při výběru mezi Wi‑Fi a LiFi záleží na prostředí, pohybu zařízení a požadované službě. Neprůhledná stěna světelný spoj omezuje; okna, odrazy a poloha přijímače ovlivňují skutečnou oblast přenosu. Překážka může spoj zhoršit a potřeba přímé viditelnosti závisí na provedení.
+Neprůhledná stěna omezuje světelný spoj. Okna, odrazy a poloha přijímače ovlivňují, kam signál dosáhne. U některých provedení závisí spoj na přímé viditelnosti mezi vysílačem a přijímačem.
 
 Omezení světla na prostor samo nezaručuje důvěrnost. I zde je nutné ověřovat přístup, šifrovat a chránit navazující síť.
 

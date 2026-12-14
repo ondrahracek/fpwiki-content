@@ -5,7 +5,7 @@ type: topic
 tags: [imprk, virtualizace, kontejnery]
 sources: []
 created: 2026-12-11
-updated: 2026-12-12
+updated: 2026-12-13
 ---
 # Virtualizace a kontejnery
 
@@ -57,7 +57,7 @@ Kopie konfigurace i dat musí být dostupné po ztrátě původního hostitele. 
 
 Aplikaci s potřebnými knihovnami a soubory lze připravit také pro **kontejner**. Na jednom hostiteli kontejnery sdílejí jádro hostitelského operačního systému; každý tedy nepotřebuje vlastní celé jádro. To umožňuje úspornější provoz a přenos mezi kompatibilními prostředími.
 
-Sdílené jádro je zároveň společnou bezpečnostní hranicí. Izolace kontejnerů není absolutní zárukou.
+Sdílené jádro je společná bezpečnostní hranice. Zranitelnost v jádře může zasáhnout více kontejnerů na stejném hostiteli.
 
 Docker je platforma pro sestavení, distribuci a spuštění kontejnerů. Je užitečné rozlišovat:
 
@@ -80,7 +80,9 @@ Pokud aplikaci tvoří mnoho kontejnerů na více strojích, ruční spouštěn�
 - Řídicí část plánuje a koordinuje stav; **kubelet** na pracovním uzlu zajišťuje běh podů. Úložiště **etcd** uchovává údaje o stavu clusteru.
 - Svazek umožňuje předat aplikaci úložiště oddělené od samotného procesu kontejneru.
 
-Orchestrace pomáhá škálovat počet replik a obnovovat provoz, avšak sama nezaručuje dostupnost dat ani bezpečnost. Řídicí rozhraní, uzly, image, síťová komunikace i uložený stav potřebují ochranu a omezená oprávnění. **CaaS** (*Containers as a Service*, kontejnery jako služba) nabízí kontejnerovou platformu jako službu; rozdělení provozu a ochrany mezi zákazníka a poskytovatele závisí na konkrétní službě.
+Kdo získá přístup ke správě clusteru, může měnit jeho nasazení. Oprávnění proto omezujeme v řídicím rozhraní, na uzlech, v registru imagí, v síti i u uloženého stavu.
+
+**CaaS** (*Containers as a Service*, kontejnery jako služba) poskytuje kontejnerovou platformu jako službu. Poskytovatel spravuje sjednané části platformy a zákazník na ní nasazuje své aplikace.
 
 ## Reference
 

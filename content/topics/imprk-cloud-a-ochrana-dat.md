@@ -5,7 +5,7 @@ type: topic
 tags: [imprk, cloud, ochrana-dat]
 sources: []
 created: 2026-12-11
-updated: 2026-12-12
+updated: 2026-12-13
 ---
 # Cloud a ochrana dat
 
@@ -30,22 +30,13 @@ Přesné rozdělení se řídí konkrétní službou a smlouvou. Prostředí mů
 - **Komunitní:** slouží skupině organizací se společnými požadavky.
 - **Hybridní:** propojuje různá cloudová prostředí.
 
-Podrobnosti rozvádí [[cloud-computing|cloud computing]].
-
-Při výběru firma zvažuje obě strany:
-
-- **Přínos:** může pružněji měnit kapacitu a využít provozní i bezpečnostní schopnosti poskytovatele.
-- **Závislost:** potřebuje konektivitu a je vázána limity, cenou a podmínkami ukončení služby dodavatele.
-
-Náklady ani bezpečnost nejsou automaticky lepší; záleží na konkrétní službě a jejím nastavení.
+V cloudu může firma pružně měnit kapacitu a využít provozní i bezpečnostní nástroje poskytovatele. Potřebuje spolehlivé připojení a sjednané podmínky, za kterých lze data přenést jinam. Podrobnosti rozvádí [[cloud-computing|cloud computing]].
 
 ## Ochrana cloudového prostředí a sdílená odpovědnost
 
 U aplikace pro dokumenty poskytovatel obvykle chrání fyzickou infrastrukturu a vrstvy služby, které provozuje. Firma spravuje svěřené identity, nastavení a data podle možností služby. Kdo například aktualizuje systém, zaznamenává události a zálohuje, musí vyplývat ze smlouvy a dokumentace.
 
-U IaaS zákazník zpravidla řeší více povinností kolem systému než u hotové aplikace SaaS. **Bezpečnost je společná práce obou stran.**
-
-![[imprk-cloud-a-ochrana-dat.png|Sdílená odpovědnost poskytovatele a zákazníka za cloud a ochranu dat]]
+![[imprk-cloud-a-ochrana-dat.png|U aplikace SaaS poskytovatel zajišťuje její provoz. Zákazník spravuje svá data, účty a přístupy.]]
 
 Základ tvoří několik navazujících opatření:
 
@@ -67,7 +58,7 @@ Dokument potřebuje ochranu při přenosu, uložení i používání. Cílem je 
 - **Pro obnovu** stanovit četnost, historii a umístění záloh, chránit je před smazáním či změnou a pravidelně zkoušet obnovení dat i služby. Replikace pomáhá dostupnosti, ale může přenést i chybu nebo smazání; sama není zálohou.
 - **Rozdělení odpovědnosti:** konkrétně určit, kdo nastavuje ochranu, spravuje klíče a práva, kontroluje zálohy, oznamuje incident a provádí obnovu. Tyto úkoly nesmí zůstat mezi stranami bez vlastníka.
 
-Pomoci může i prevence úniku dat (**DLP**, *Data Loss Prevention*), která podle nastavených pravidel sleduje nebo omezuje nežádoucí předání citlivého obsahu. Účinnost závisí na správném nastavení a dalších opatřeních. Podrobnosti typů záloh a ověřování obnovy rozvádí [[imprk-uloziste-zalohy-a-obnova|úložiště, zálohy a obnova]].
+Prevence úniku dat (**DLP**, *Data Loss Prevention*) podle nastavených pravidel sleduje nebo omezuje předání citlivého obsahu. Typy záloh a ověřování obnovy rozvádí [[imprk-uloziste-zalohy-a-obnova|úložiště, zálohy a obnova]].
 
 ### Bezpečnost cloudové služby a ochrana osobních údajů
 
@@ -91,13 +82,11 @@ U pronajaté aplikace pro dokumenty řešíme dvě otázky:
 - **Změnu a ukončení:** jak proběhne migrace a vrácení či odstranění dat.
 - **Praktickou funkci:** v malém pilotním provozu si tým vyzkouší běžnou práci, správu přístupů i obnovu dat. Ukáže se, které postupy musí firma změnit a koho zaškolit.
 
-SLA samo o sobě neobnoví data ani nezajistí cestu mezi uživatelem a cloudem.
-
 ## Bezpečnost jako služba
 
 **SecaaS** (*Security as a Service*) znamená poskytování bezpečnostní funkce jako služby. Může jít například o správu identit, ochranu webu a pošty, DLP, sběr a vyhodnocování bezpečnostních událostí (**SIEM**, *Security Information and Event Management*, správa bezpečnostních informací a událostí), šifrování, síťovou ochranu či podporu obnovy po havárii. Služba může snížit nároky na vlastní infrastrukturu, ale organizace musí určit její rozsah, nastavit ji a řešit také hrozby na svých koncových zařízeních.
 
-Další příklady jsou zálohování jako služba, správa klíčů jako služba nebo firewall jako služba. **NaaS** (*Network as a Service*, síť jako služba) poskytuje síťové funkce jako službu; není samo o sobě totožné s bezpečnostním modelem přístupu. U všech těchto nabídek rozhoduje konkrétní smlouva a schopnost navázat službu na procesy zákazníka.
+Další příklady jsou zálohování jako služba, správa klíčů jako služba nebo firewall jako služba. **NaaS** (*Network as a Service*, síť jako služba) poskytuje síťové funkce, například propojení poboček.
 
 ## Reference
 

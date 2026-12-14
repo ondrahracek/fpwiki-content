@@ -5,7 +5,7 @@ type: topic
 tags: [imprk, rizeni-rizik, kyberneticka-bezpecnost]
 sources: []
 created: 2026-12-11
-updated: 2026-12-12
+updated: 2026-12-13
 ---
 # Průmyslové řízení a jeho bezpečnost
 
@@ -134,7 +134,7 @@ Požadavky se skládají z komponent, které se řadí do rodin a tříd. Úrovn
 - **`AVA_VAN`** je kód rodiny *Vulnerability Analysis* (analýza zranitelností) ve třídě **AVA**, *Vulnerability Assessment* (posouzení zranitelností). Rozsah analýzy se liší hloubkou a uvažovaným potenciálem útočníka.
 - **Laboratoř** posuzuje dokumentaci a výsledky zkoušek podle toho, zda je předmětem posouzení profil ochrany, bezpečnostní cíl nebo konkrétní produkt. Výsledek používá **certifikační autorita** při rozhodování o certifikátu.
 
-Při čtení certifikátu zkontrolujeme **bezpečnostní cíl, verzi a konfiguraci produktu a předpoklady prostředí**. Bezpečnost celého nasazení dál závisí na instalaci, obsluze a rizicích provozu.
+Certifikát se vztahuje na **bezpečnostní cíl, určenou verzi a konfiguraci produktu a stanovené předpoklady prostředí**.
 
 ## Reference
 
