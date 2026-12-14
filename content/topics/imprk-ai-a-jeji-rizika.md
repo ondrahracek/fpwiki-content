@@ -5,7 +5,7 @@ type: topic
 tags: [imprk, ai, riziko]
 sources: []
 created: 2026-12-11
-updated: 2026-12-12
+updated: 2026-12-13
 ---
 # Umělá inteligence a její rizika
 
@@ -23,8 +23,6 @@ Systém může podle snímku upozornit na možnou výrobní vadu nebo pomoci bez
 - **Učení bez učitele:** vstupy nemají požadovaná označení. Model může hledat skupiny podobných provozních záznamů.
 - **Posilované učení:** agent zkouší činnosti v prostředí a dostává zpětnou vazbu v podobě odměny. Tak se může učit volit tahy ve hře.
 
-Trénovací data slouží k učení parametrů; oddělená testovací data pomáhají posoudit, jak se model chová na dosud neviděných případech. Dobré skóre na testu přesto nezaručuje stejný výkon po změně prostředí nebo vstupů.
-
 ## Neuronová síť a její učení
 
 ![[imprk-ai-a-jeji-rizika.png|Při učení se nastaví parametry; hotový model je při zpracování nového vstupu použije]]
@@ -37,11 +35,12 @@ Vrátíme se ke kontrole dílů. Síť dostane snímek a má upozornit na možno
 
 Představme si příznak ze snímku, třeba velikost světlé skvrny. **Váha** určuje sílu jejího příspěvku k výpočtu neuronu a **bias** neboli posun mění výchozí hodnotu součtu. **Aktivační funkce** vytvoří výstup pro další vrstvu. Nelineární aktivace umožní skládat složitější rozhodnutí, například rozlišit skvrnu od kombinace znaků typických pro vadu.
 
-Jak se síť z příkladů učí?
+Jak vznikne model pro kontrolu dílů?
 
 1. Dostane snímek se známým označením a vytvoří odhad. **Ztrátová funkce** číselně vyjádří rozdíl mezi odhadem a cílem.
 2. **Zpětné šíření chyby** (*backpropagation*) vypočítá vliv parametrů na chybu. Optimalizační algoritmus podle toho upraví váhy a posuny.
-3. Hotový model použije naučené parametry na novém snímku. Oddělená testovací data pomáhají posoudit jeho chování na dosud neviděných dílech.
+3. Na oddělených testovacích snímcích ověříme, jak model rozpoznává vady u dílů, které při učení neviděl.
+4. V provozu model použije naučené parametry na novém snímku a označí kus ke kontrole.
 
 Předtrénování může model nejprve naučit obecnější reprezentace a následné dotrénování jej přizpůsobí kontrole dílů. **Autoenkodér** je jiný příklad: učí se vstup zakódovat do reprezentace a z ní jej zrekonstruovat. Hluboké učení se neomezuje na autoenkodéry ani na učení bez učitele.
 
@@ -78,7 +77,7 @@ Důvěryhodnost zahrnuje bezpečnost a robustnost, soukromí, lidskou kontrolu, 
 
 Při **AIaaS** (*AI as a Service*, umělá inteligence jako služba) poskytuje model nebo aplikaci externí dodavatel. Organizace nemusí sama pořizovat veškerou výpočetní infrastrukturu.
 
-Před vložením údajů potřebuje ověřit, kdo k nim má přístup, jak se uchovávají a jak s nimi dodavatel pracuje. Posuzuje také dostupnost služby a závislost na dodavateli. Citlivé údaje nepatří do služby automaticky jen proto, že je snadno dostupná.
+Při výběru služby firma zjišťuje, kdo má k vloženým údajům přístup, jak dlouho se uchovávají a k čemu je dodavatel používá. Pokud na službě závisí výroba, zajímá ji i to, jak bude kontrolovat díly při jejím výpadku.
 
 ## AI v kybernetické bezpečnosti
 
@@ -94,7 +93,7 @@ Ohrožen může být i samotný systém AI: například změnou trénovacích da
 - oddělovat nedůvěryhodné vstupy a ověřovat výstupy;
 - u významných akcí vyžadovat lidské schválení.
 
-Pouhé filtrování vstupu nezaručuje úplnou ochranu. Znalostní báze **ATLAS** (*Adversarial Threat Landscape for Artificial Intelligence Systems*) organizace MITRE pomáhá systematicky popisovat hrozby vůči systémům AI.
+Znalostní báze **ATLAS** (*Adversarial Threat Landscape for Artificial Intelligence Systems*) organizace MITRE popisuje hrozby vůči systémům AI.
 
 ## Evropský AI Act
 

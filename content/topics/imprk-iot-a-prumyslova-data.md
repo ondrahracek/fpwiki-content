@@ -5,7 +5,7 @@ type: topic
 tags: [imprk, iot, blockchain]
 sources: []
 created: 2026-12-11
-updated: 2026-12-12
+updated: 2026-12-13
 ---
 # IoT, průmyslová data a jejich bezpečnost
 
@@ -22,7 +22,7 @@ Jedno zařízení může spojit měření, výpočet, komunikaci, ovládání, u
 
 ## Síť věcí a cesta dat
 
-![[imprk-iot-a-prumyslova-data.png|Příklad ochrany měření v zařízení, při přenosu a při zpracování v aplikaci]]
+![[imprk-iot-a-prumyslova-data.png|Čidlo na motoru měří teplotu. Brána předá hodnotu aplikaci údržby.]]
 
 **NoT** (*Network of Things*, síť věcí) popisuje části propojeného systému a jejich spolupráci. U motoru lze sledovat cestu jednoho měření:
 
@@ -63,7 +63,7 @@ Měření teploty dává větší smysl s údajem, **odkud a z jakého času je*
 
 Data se nejdřív shromáždí a připraví. Model se vytvoří, ověří, nasadí a sleduje při změně provozu. Předpověď je odhad a doporučení závisí na cíli i kvalitě modelu. **V reálném čase** znamená, že výsledek dorazí do lhůty, ve které je ještě užitečný.
 
-Ochrana zahrnuje čidla, přenos, infrastrukturu, úložiště, analytické nástroje i přístup k výsledkům. Doplňují se oprávnění, šifrování, záznam činností a zálohy. **Privacy by design** znamená navrhovat ochranu soukromí už při volbě údajů a účelu. Pomůže omezení sběru, oddělení účelů nebo agregace. Při anonymizaci je potřeba posoudit, zda osobu odhalí spojení s jinými dostupnými údaji.
+**Privacy by design** znamená navrhovat ochranu soukromí už při volbě údajů a účelu. Pomůže omezení sběru, oddělení účelů nebo agregace. Spojením anonymizovaných údajů s jiným souborem se někdy dá osoba znovu určit.
 
 ## Blockchain a důvěra v záznamy
 
@@ -85,7 +85,9 @@ U záznamu o kontrole lze doložit návaznost, ale údaj z chybně kalibrovanéh
 
 **Soukromí.** Záznam ve veřejném řetězci může zůstat dlouho čitelný a spojitelný s člověkem. Citlivý obsah lze držet mimo řetězec s řízeným přístupem a v řetězci uložit jen jeho otisk, pokud to účel dovolí. Soukromí posuzujeme i u samotného otisku a metadat.
 
-**BaaS** (*Blockchain as a Service*), blockchain jako služba, znamená, že část infrastruktury zajišťuje poskytovatel. Prověř správu klíčů a přístupů, ochranu aplikací, zálohování mimo službu i možnost samostatné obnovy. **SLA** (*Service Level Agreement*, dohoda o úrovni služby) popisuje, co poskytovatel v dostupnosti a podpoře smluvně slibuje. Repliky knihy samy nenahradí nezávislou zálohu dat.
+**BaaS** (*Blockchain as a Service*, blockchain jako služba) znamená, že část infrastruktury blockchainu zajišťuje poskytovatel. **SLA** (*Service Level Agreement*, dohoda o úrovni služby) stanoví například dostupnost a rozsah podpory.
+
+Nezávislá záloha chrání data i při společném výpadku replik nebo ztrátě přístupu ke službě.
 
 Na propojení výroby a jejího digitálního modelu navazuje [[imprk-prumysl-4-0-a-digitalni-vyroba|Průmysl 4.0 a digitální výroba]].
 

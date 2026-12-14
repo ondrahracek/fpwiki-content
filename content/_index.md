@@ -1,7 +1,7 @@
 ---
 title: "Index"
 type: index
-updated: '2026-12-12'
+updated: '2026-12-13'
 ---
 
 # Index — FP VUT Wiki
@@ -303,11 +303,11 @@ Každé téma obsahuje výukové video s českými titulky.
 - [[imprk-scada|SCADA a řízení průmyslových procesů]] — cesta měření, alarm a zásah obsluhy, řízení a DPI.
 - [[imprk-datova-centra|Datová centra]] — tři infrastruktury, Tier, certifikace a provoz při výpadku napájení.
 - [[imprk-virtualizace-a-kontejnery|Virtualizace a kontejnery]] — hypervizor, ochrana a obnova virtuálního prostředí, Dockerfile, image a orchestrace.
-- [[imprk-uloziste-zalohy-a-obnova|Úložiště, zálohy a obnova]] — NAS a SAN, zálohovací služby, pravidlo 3-2-1-1-0 a zkoušky obnovy.
+- [[imprk-uloziste-zalohy-a-obnova|Úložiště, zálohy a obnova]] — NAS a SAN, typy záloh, ověření obnovitelnosti a cíle RPO a RTO.
 - [[imprk-cloud-a-ochrana-dat|Cloud a ochrana dat]] — pravidla poskytovatele, sdílená odpovědnost a ochrana cloudových služeb a dat.
 - [[imprk-prumyslove-bezpecnostni-zony|Průmyslové zóny a firewally]] — segmentace, zapojení DMZ, pravidla firewallu a jednosměrný přenos.
 - [[imprk-prumyslove-bezdratove-site|Průmyslové bezdrátové sítě]] — Wi-Fi, rušení, Clear Space a LiFi.
 - [[imprk-prumysl-4-0-a-digitalni-vyroba|Průmysl 4.0 a digitální výroba]] — principy průmyslové výroby, Průmysl 5.0 a digitální dvojče.
-- [[imprk-iot-a-prumyslova-data|IoT, průmyslová data a jejich bezpečnost]] — šest oblastí ochrany IoT, velká data a blockchain.
+- [[imprk-iot-a-prumyslova-data|IoT, průmyslová data a jejich bezpečnost]] — měření teploty motoru, šest oblastí ochrany IoT, velká data a blockchain.
 - [[imprk-zero-trust-a-sase|Zero Trust a SASE]] — řízení přístupu k aplikacím a síťové a bezpečnostní služby.
 - [[imprk-ai-a-jeji-rizika|Umělá inteligence a její rizika]] — způsoby učení, rizika, obrana a pravidla pro AI.

@@ -5,7 +5,7 @@ type: topic
 tags: [imprk, redundance]
 sources: []
 created: 2026-12-11
-updated: 2026-12-12
+updated: 2026-12-13
 ---
 # Odolnost průmyslových sítí
 
@@ -29,7 +29,7 @@ Delší doba mezi poruchami a kratší oprava v tomto modelu zvyšují dostupnos
 
 Náhradní trasa sama nemusí v krizi pomoci, pokud ji nikdo neudržuje a přepnutí nebylo vyzkoušeno.
 
-**MCN** (*Mission Critical Networks*, sítě pro kritické úlohy) se navrhují tak, aby při poruše zachovaly potřebnou funkci nebo ji rychle obnovily. Požadavky se stanovují podle konkrétní aplikace: jinou dobu přerušení snese dohled a jinou řízení procesu. Odolnost proti poruše neznamená, že je systém odolný proti každé možné události.
+**MCN** (*Mission Critical Networks*, sítě pro kritické úlohy) mají při poruše zachovat potřebnou funkci nebo ji rychle obnovit. Jinou dobu přerušení může snést dohled a jinou přímé řízení procesu.
 
 ![[imprk-tri-druhy-redundance.png|Redundance spojů, zařízení a napájení odpovídají na tři samostatné otázky]]
 
@@ -122,7 +122,7 @@ V čistírně odpadních vod propojujeme samostatné technologické objekty. Nab
 - **Hvězda** soustřeďuje komunikaci do centrálního bodu. Jeho porucha ohrozí připojené větve.
 - **Kruh** přidává alternativní trasu. Při rozšíření je nutné ověřit, zda nové propojení nezavádí další jediný bod selhání.
 
-V některých areálech může kruh potřebovat méně kabeláže než samostatné trasy do středu. Záleží na umístění uzlů a použitelných trasách. Odolnost se ověřuje podle skutečného provedení a přepnutí.
+V některých areálech může kruh potřebovat méně kabeláže než samostatné trasy do středu. Rozhoduje rozmístění uzlů a délka dostupných tras.
 
 Ve slévárně může síť vznikat postupně za provozu. Páteřní uzly lze propojit optickým kruhem a podružné rozvaděče připojit k příslušným uzlům. Návrh musí počítat s prachem, mechanickou ochranou kabelů, napájením a dohledem. Bezdrátové pokrytí mobilních pracovišť se posuzuje podle podmínek haly.
 

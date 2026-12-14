@@ -5,7 +5,7 @@ type: topic
 tags: [imprk, zero-trust, sase]
 sources: []
 created: 2026-12-11
-updated: 2026-12-12
+updated: 2026-12-13
 ---
 # Zero Trust a SASE
 
@@ -60,11 +60,11 @@ Tyto přístupy se mohou doplňovat. Například spojení VPN lze dále omezit s
 
 **Rozšířená správa identit** staví rozhodování na identitách a jejich atributech. **SDN** (*Software-Defined Networking*, softwarově definovaná síť) odděluje řízení sítě od přeposílání provozu a umožňuje pravidla spravovat softwarem. **SDP** (*Software-Defined Perimeter*, softwarově definovaný perimetr) zprostředkovává přístup až po ověření a autorizaci a omezuje viditelnost chráněných prostředků. Jde o možné stavební prvky, ne o povinnou jedinou podobu Zero Trust.
 
-Praktická opatření zahrnují **NAC** (*Network Access Control*, řízení přístupu do sítě) a správu zařízení, vícefaktorové ověřování, ochranu koncových bodů a záznamy pro odhalení neobvyklého chování. Vzdálená izolace prohlížeče může zpracovat nedůvěryhodný web mimo uživatelovo zařízení. Žádné jednotlivé opatření však nezaručuje odstranění všech hrozeb.
+Praktická opatření zahrnují **NAC** (*Network Access Control*, řízení přístupu do sítě) a správu zařízení, vícefaktorové ověřování, ochranu koncových bodů a záznamy pro odhalení neobvyklého chování. Vzdálená izolace prohlížeče může zpracovat nedůvěryhodný web mimo uživatelovo zařízení.
 
 ## SASE: síť a bezpečnost jako propojené služby
 
-**SASE** spojuje síťové funkce a bezpečnostní služby do architektury pro přístup k aplikacím a zdrojům z různých míst. Provoz může procházet blízkým bodem přítomnosti poskytovatele (*Point of Presence*, PoP), kde se uplatní příslušné kontroly. Konkrétní uspořádání a nabídka se liší.
+**SASE** spojuje síťové funkce a bezpečnostní služby do architektury pro přístup k aplikacím a zdrojům z různých míst. Provoz z pobočky může projít blízkým bodem přítomnosti poskytovatele (*Point of Presence*, PoP), kde se použijí bezpečnostní pravidla.
 
 - **SD-WAN** (*Software-Defined Wide Area Network*, softwarově definovaná rozlehlá síť) softwarově řídí propojení lokalit a volbu cest pro provoz aplikací.
 - **SWG** (*Secure Web Gateway*, bezpečná webová brána) kontroluje přístup na web podle bezpečnostní politiky.
@@ -72,7 +72,7 @@ Praktická opatření zahrnují **NAC** (*Network Access Control*, řízení př
 - **FWaaS** (*Firewall as a Service*, firewall jako služba) poskytuje firewallové kontroly jako službu.
 - **ZTNA** řídí přístup ke konkrétním soukromým aplikacím podle identity a kontextu.
 
-SASE tedy zahrnuje síťovou i bezpečnostní část; označení **SaaS** (*Software as a Service*, software jako služba) popisuje způsob poskytování aplikace, není samo o sobě bezpečnostní funkcí SASE. Pro pobočky a vzdálené uživatele může sjednocení politik zjednodušit správu a omezit nutnost vést veškerý cloudový provoz přes centrálu. Výsledek závisí na návrhu, konektivitě a dostupnosti služeb, nikoli jen na nákupu platformy.
+**SaaS** (*Software as a Service*, software jako služba) označuje způsob, jakým zákazník získá hotovou aplikaci. SASE může řídit přístup k této aplikaci z pobočky i z domova. Provoz k ní pak může jít přes kontrolní bod poskytovatele přímo do cloudu.
 
 ### Přínosy a omezení nasazení
 
@@ -82,7 +82,7 @@ SASE může sjednotit politiku, zlepšit přehled a pružněji připojit pobočk
 - Jaké zpoždění připojení přidá a jsou aplikace kompatibilní?
 - Jak se zpracovávají data a jaké jsou ceny a pokrytí?
 
-Jediný poskytovatel automaticky neznamená jediný bod selhání. Společná závislost na jeho službách však může mít široký dopad.
+Pokud všechny pobočky používají jeden bod přítomnosti bez náhradní trasy, jeho výpadek jim může současně odříznout přístup k aplikacím.
 
 V průmyslovém prostředí je třeba nejprve zmapovat komunikaci a požadavky **OT** (*Operational Technology*, provozní technologie). Starší řídicí zařízení nemusí podporovat agenta, moderní autentizaci nebo časté aktualizace; dostupnost a časová odezva mohou být zásadní pro bezpečný provoz. Přístup se proto zavádí postupně, s testováním a koordinací **IT** (*Information Technology*, informační technologie) a OT. Bezpečné místní řízení a vhodná segmentace zůstávají důležité i tehdy, když vzdálený přístup používá cloudovou službu.
 

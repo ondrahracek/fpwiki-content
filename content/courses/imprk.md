@@ -8,7 +8,7 @@ semester: winter
 tags: [imprk, kyberneticka-bezpecnost, rizeni-rizik]
 sources: []
 created: 2026-12-11
-updated: 2026-12-12
+updated: 2026-12-13
 ---
 # Management průmyslových řešení (ImprK)
 
@@ -71,9 +71,7 @@ Za úvodem každé kapitoly si můžeš rozbalit výukové video s českými tit
 
 [[imprk-prumysl-4-0-a-digitalni-vyroba|Digitální výroba]] · [[imprk-iot-a-prumyslova-data|IoT a průmyslová data]]
 
-- [[imprk-prumysl-4-0-a-digitalni-vyroba#tři-principy-na-výrobní-lince|Modularita: jak vyměnit část výrobní linky]]
-- [[imprk-prumysl-4-0-a-digitalni-vyroba#tři-principy-na-výrobní-lince|Škálovatelnost: jak zvýšit potřebnou kapacitu]]
-- [[imprk-prumysl-4-0-a-digitalni-vyroba#tři-principy-na-výrobní-lince|Flexibilita: jak upravit výrobu pro jiný výrobek]]
+- [[imprk-prumysl-4-0-a-digitalni-vyroba#tři-principy-na-výrobní-lince|Modularita, škálovatelnost a flexibilita na výrobní lince]]
 - [[imprk-iot-a-prumyslova-data#bezpečnost-iot-od-zařízení-po-data|Šest oblastí ochrany od čidla po cloud a data]]
 
 ## Návaznosti k provozu a bezpečnosti

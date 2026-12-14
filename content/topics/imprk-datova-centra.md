@@ -5,7 +5,7 @@ type: topic
 tags: [imprk, redundance]
 sources: []
 created: 2026-12-11
-updated: 2026-12-12
+updated: 2026-12-13
 ---
 # Datová centra
 
@@ -23,7 +23,7 @@ Pro pochopení provozu centra lze rozlišit tři vzájemně navazující infrast
 
 ![[imprk-tri-vrstvy-datoveho-centra.png|Chlazení a rozvod energie, pracoviště obsluhy a zákaznické servery s úložištěm]]
 
-Vrstvy mají různé účely a přístupy, ale závisejí na sobě: zákaznický server potřebuje napájení a chlazení a provozovatel musí stav podpůrných systémů sledovat. Oddělení sítí a řízení přístupu omezuje vzájemný dopad problému. Jde o funkční členění centra, nikoli o tři vrstvy síťového modelu OSI (*Open Systems Interconnection*, propojení otevřených systémů).
+Zákaznický server odebírá energii a potřebuje chlazení. Provozovatel stav těchto technologií sleduje ze své sítě. Oddělení sítí omezuje, kam se může problém z jedné vrstvy rozšířit.
 
 ## Podpůrné systémy
 
@@ -85,7 +85,7 @@ Fyzická ochrana postupně omezuje přístup od hranice areálu až k datovým s
 
 Přístup oprávněného pracovníka také potřebuje kontrolu. Technik může omylem odpojit špatnou větev nebo použít širší oprávnění, než potřebuje. Pomůže označení tras, ověření zásahu před jeho provedením a evidence změn.
 
-Dohled infrastruktury, označovaný také **DCIM** (*Data Center Infrastructure Management*, správa infrastruktury datového centra), soustřeďuje informace o energii, chlazení, prostředí a dalších technologiích. Varování má smysl jen tehdy, je-li určeno, kdo na něj reaguje a jak. Záložní prvek se také pravidelně udržuje a zkouší; samotné zapojení nezaručí úspěšné převzetí provozu.
+Dohled infrastruktury, označovaný také **DCIM** (*Data Center Infrastructure Management*, správa infrastruktury datového centra), soustřeďuje údaje o energii, chlazení a prostředí. Obsluha tak může vidět třeba růst teploty v konkrétní řadě rozvaděčů.
 
 ## Co odlišuje Tier I až IV
 
